@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#8B5CF6"/>
+  <!-- Sharp square wave - digital/binary pattern -->
+  <path d="M 14,48 L 14,28 L 22,28 L 22,48 L 26,48 L 26,28 L 30,28 L 30,48 L 38,48 L 38,28 L 42,28 L 42,48 L 46,48 L 46,28 L 54,28 L 54,48 L 58,48 L 58,28 L 62,28 L 62,48 L 66,48" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- Subtle binary dots -->
+  <circle cx="18" cy="54" r="1.5" fill="white" opacity="0.4"/>
+  <circle cx="24" cy="54" r="1.5" fill="white" opacity="0.4"/>
+  <circle cx="30" cy="54" r="1.5" fill="white" opacity="0"/>
+  <circle cx="36" cy="54" r="1.5" fill="white" opacity="0.4"/>
+  <circle cx="42" cy="54" r="1.5" fill="white" opacity="0"/>
+  <circle cx="48" cy="54" r="1.5" fill="white" opacity="0.4"/>
+  <circle cx="54" cy="54" r="1.5" fill="white" opacity="0.4"/>
+  <circle cx="60" cy="54" r="1.5" fill="white" opacity="0"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#10B981"/>
+  <!-- Bird preening/grooming its feathers - self-improvement -->
+  <g transform="translate(38, 40)">
+    <!-- Body - slightly curved, preening posture -->
+    <ellipse cx="2" cy="2" rx="7" ry="10" fill="white" transform="rotate(10)"/>
+    <!-- Left wing - slightly extended for preening -->
+    <path d="M-5,-2 Q-16,0 -18,8 Q-12,4 -6,2Z" fill="white"/>
+    <!-- Right wing - folded -->
+    <path d="M7,0 Q14,-2 16,6 Q12,4 8,2Z" fill="white"/>
+    <!-- Head - turned back toward wing (preening) -->
+    <circle cx="-4" cy="-8" r="5" fill="white"/>
+    <!-- Beak - pointed toward body/wing (grooming) -->
+    <path d="M-7,-6 L-12,-2 L-6,-4Z" fill="#10B981"/>
+    <!-- Eye -->
+    <circle cx="-5.5" cy="-9.5" r="1.1" fill="#10B981"/>
+    <!-- Small feather details being preened -->
+    <path d="M-14,4 Q-16,2 -15,6" stroke="white" stroke-width="1" fill="none" stroke-linecap="round"/>
+    <path d="M-16,6 Q-18,4 -17,8" stroke="white" stroke-width="0.8" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <!-- Tail -->
+    <path d="M5,11 L8,18 L1,18Z" fill="white"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Upstreaming: Arrow pointing upward with stream/branch -->
+  <circle cx="40" cy="40" r="38" fill="#8B5CF6"/>
+  <g transform="translate(40, 40)" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Main stream (vertical line going up) -->
+    <line x1="0" y1="22" x2="0" y2="-8"/>
+    <!-- Upward arrow -->
+    <polygon points="0,-20 8,-8 3,-8 3,0 -3,0 -3,-8 -8,-8" fill="white" stroke="none"/>
+    <!-- Branch merging in from the right -->
+    <path d="M16,16 C16,6 6,2 0,2" fill="none"/>
+    <!-- Branch merging in from the left -->
+    <path d="M-14,18 C-14,10 -6,6 0,6" fill="none"/>
+    <!-- Small dots at branch origins -->
+    <circle cx="16" cy="16" r="2.5" fill="white" stroke="none"/>
+    <circle cx="-14" cy="18" r="2.5" fill="white" stroke="none"/>
+  </g>
+</svg>

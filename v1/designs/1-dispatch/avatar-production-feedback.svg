@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Production Feedback: Arrow with pulse/heartbeat line -->
+  <circle cx="40" cy="40" r="38" fill="#F59E0B"/>
+  <g transform="translate(40, 40)" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Heartbeat/pulse line -->
+    <polyline points="-26,4 -16,4 -12,-8 -6,16 0,-12 6,8 10,4 16,4"/>
+    <!-- Arrow continuing from pulse -->
+    <line x1="16" y1="4" x2="22" y2="4"/>
+    <polygon points="22,4 28,4 22,-1" fill="white" stroke="none"/>
+    <polygon points="22,4 28,4 22,9" fill="white" stroke="none"/>
+    <!-- Arrow tip -->
+    <polygon points="24,4 30,0 30,8" fill="white" stroke="none"/>
+    <!-- Feedback loop arrow curving back underneath -->
+    <path d="M26,10 C26,20 -20,22 -24,10" stroke-width="2" opacity="0.6"/>
+    <polyline points="-20,12 -24,10 -22,6" stroke-width="2" opacity="0.6"/>
+  </g>
+</svg>

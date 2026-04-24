@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#0EA5E9"/>
+  <!-- Hawk-like bird looking down, scanning/surveying -->
+  <g transform="translate(40, 38)">
+    <!-- Body - upright perched pose -->
+    <ellipse cx="0" cy="4" rx="6" ry="10" fill="white" transform="rotate(5)"/>
+    <!-- Left wing folded -->
+    <path d="M-5,-2 Q-14,-4 -16,6 Q-10,4 -6,2Z" fill="white"/>
+    <!-- Right wing folded -->
+    <path d="M5,-2 Q14,-4 16,6 Q10,4 6,2Z" fill="white"/>
+    <!-- Head - tilted downward -->
+    <circle cx="0" cy="-8" r="5.5" fill="white"/>
+    <!-- Beak pointing down -->
+    <path d="M-1.5,-6 L0,-1 L1.5,-6Z" fill="#0EA5E9"/>
+    <!-- Eye - alert, looking down -->
+    <circle cx="-2" cy="-9" r="1.2" fill="#0EA5E9"/>
+    <circle cx="2" cy="-9" r="1.2" fill="#0EA5E9"/>
+    <!-- Tail -->
+    <path d="M-3,13 L0,18 L3,13Z" fill="white"/>
+  </g>
+</svg>

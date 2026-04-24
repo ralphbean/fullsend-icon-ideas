@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Architecture Drift: Traces diverging from parallel paths -->
+  <circle cx="40" cy="40" r="40" fill="#EF4444"/>
+  <g fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top parallel trace (stays straight - the baseline) -->
+    <path d="M 12,30 L 68,30"/>
+    <!-- Middle trace starts parallel then drifts -->
+    <path d="M 12,40 L 35,40 L 45,46 L 68,46"/>
+    <!-- Bottom trace drifts more -->
+    <path d="M 12,50 L 28,50 L 38,60 L 68,60"/>
+  </g>
+  <!-- Pads -->
+  <g fill="white">
+    <circle cx="12" cy="30" r="3"/>
+    <circle cx="68" cy="30" r="3"/>
+    <circle cx="12" cy="40" r="3"/>
+    <circle cx="68" cy="46" r="3"/>
+    <circle cx="12" cy="50" r="3"/>
+    <circle cx="68" cy="60" r="3"/>
+  </g>
+  <!-- Drift indicator - dashed reference lines -->
+  <path d="M 45,40 L 68,40" stroke="white" stroke-width="1" stroke-dasharray="3,3" opacity="0.4" fill="none" stroke-linecap="round"/>
+  <path d="M 38,50 L 68,50" stroke="white" stroke-width="1" stroke-dasharray="3,3" opacity="0.4" fill="none" stroke-linecap="round"/>
+</svg>

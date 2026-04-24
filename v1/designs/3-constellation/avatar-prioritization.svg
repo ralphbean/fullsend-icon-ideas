@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <circle cx="40" cy="40" r="40" fill="#3B82F6"/>
+  <!-- Prioritization: diamond hierarchy pattern -->
+  <g stroke="white" stroke-width="1.2" stroke-opacity="0.8">
+    <!-- Top of diamond -->
+    <line x1="40" y1="10" x2="25" y2="28"/>
+    <line x1="40" y1="10" x2="55" y2="28"/>
+    <!-- Upper mid -->
+    <line x1="25" y1="28" x2="40" y2="40"/>
+    <line x1="55" y1="28" x2="40" y2="40"/>
+    <line x1="25" y1="28" x2="55" y2="28"/>
+    <!-- Lower mid -->
+    <line x1="40" y1="40" x2="22" y2="52"/>
+    <line x1="40" y1="40" x2="58" y2="52"/>
+    <line x1="22" y1="52" x2="58" y2="52"/>
+    <!-- Bottom of diamond -->
+    <line x1="22" y1="52" x2="40" y2="68"/>
+    <line x1="58" y1="52" x2="40" y2="68"/>
+    <!-- Cross connections for depth -->
+    <line x1="25" y1="28" x2="22" y2="52"/>
+    <line x1="55" y1="28" x2="58" y2="52"/>
+  </g>
+  <g fill="white">
+    <!-- Top priority (largest) -->
+    <circle cx="40" cy="10" r="4"/>
+    <!-- Second tier -->
+    <circle cx="25" cy="28" r="3"/>
+    <circle cx="55" cy="28" r="3"/>
+    <!-- Middle -->
+    <circle cx="40" cy="40" r="3"/>
+    <!-- Lower tier -->
+    <circle cx="22" cy="52" r="2.5"/>
+    <circle cx="58" cy="52" r="2.5"/>
+    <!-- Bottom -->
+    <circle cx="40" cy="68" r="2"/>
+  </g>
+</svg>

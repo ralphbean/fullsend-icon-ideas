@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Code: Hexagonal crystal -->
+  <circle cx="40" cy="40" r="40" fill="#F87171"/>
+  <!-- Hexagonal crystal shape -->
+  <g transform="translate(40,40)">
+    <!-- Outer hexagon facets -->
+    <polygon points="0,-22 -19,-11 -19,11 0,22 19,11 19,-11" fill="none" stroke="white" stroke-width="2.5"/>
+    <!-- Top-left facet -->
+    <polygon points="0,-22 -19,-11 0,0" fill="white" opacity="0.3"/>
+    <!-- Top-right facet -->
+    <polygon points="0,-22 19,-11 0,0" fill="white" opacity="0.2"/>
+    <!-- Left facet -->
+    <polygon points="-19,-11 -19,11 0,0" fill="white" opacity="0.15"/>
+    <!-- Right facet -->
+    <polygon points="19,-11 19,11 0,0" fill="white" opacity="0.25"/>
+    <!-- Bottom-left facet -->
+    <polygon points="-19,11 0,22 0,0" fill="white" opacity="0.1"/>
+    <!-- Bottom-right facet -->
+    <polygon points="19,11 0,22 0,0" fill="white" opacity="0.35"/>
+    <!-- Inner facet lines -->
+    <line x1="0" y1="-22" x2="0" y2="0" stroke="white" stroke-width="1" opacity="0.5"/>
+    <line x1="-19" y1="-11" x2="0" y2="0" stroke="white" stroke-width="1" opacity="0.5"/>
+    <line x1="19" y1="-11" x2="0" y2="0" stroke="white" stroke-width="1" opacity="0.5"/>
+    <line x1="-19" y1="11" x2="0" y2="0" stroke="white" stroke-width="1" opacity="0.5"/>
+    <line x1="19" y1="11" x2="0" y2="0" stroke="white" stroke-width="1" opacity="0.5"/>
+    <line x1="0" y1="22" x2="0" y2="0" stroke="white" stroke-width="1" opacity="0.5"/>
+  </g>
+</svg>

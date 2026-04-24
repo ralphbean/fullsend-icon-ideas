@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Production Feedback: Crystal with internal pulse lines -->
+  <circle cx="40" cy="40" r="40" fill="#A3E635"/>
+  <g transform="translate(40,40)">
+    <!-- Octagonal crystal shape -->
+    <polygon points="0,-26 -18,-18 -26,0 -18,18 0,26 18,18 26,0 18,-18" fill="none" stroke="white" stroke-width="2.5"/>
+    <!-- Facets -->
+    <polygon points="0,-26 -18,-18 -10,0 0,-8" fill="white" opacity="0.2"/>
+    <polygon points="0,-26 18,-18 10,0 0,-8" fill="white" opacity="0.3"/>
+    <polygon points="-18,-18 -26,0 -10,0" fill="white" opacity="0.12"/>
+    <polygon points="18,-18 26,0 10,0" fill="white" opacity="0.22"/>
+    <polygon points="-26,0 -18,18 -10,0" fill="white" opacity="0.18"/>
+    <polygon points="26,0 18,18 10,0" fill="white" opacity="0.1"/>
+    <polygon points="-18,18 0,26 0,8 -10,0" fill="white" opacity="0.25"/>
+    <polygon points="18,18 0,26 0,8 10,0" fill="white" opacity="0.15"/>
+    <!-- Center facet -->
+    <polygon points="-10,0 0,-8 10,0 0,8" fill="white" opacity="0.35"/>
+    <!-- Pulse/heartbeat line across crystal -->
+    <polyline points="-22,0 -14,0 -10,-10 -6,12 -2,-8 2,10 6,-12 10,8 14,0 22,0" fill="none" stroke="white" stroke-width="2" opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <style>
+      .trace { fill: none; stroke: #F97316; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .pad { fill: #F97316; }
+    </style>
+  </defs>
+  <!-- Dark navy background -->
+  <rect width="100" height="100" rx="8" fill="#0F172A"/>
+
+  <!-- F letter from circuit traces -->
+  <!-- Vertical stroke -->
+  <path class="trace" d="M 16,18 L 16,82"/>
+  <!-- Top horizontal -->
+  <path class="trace" d="M 16,18 L 48,18"/>
+  <!-- Middle horizontal -->
+  <path class="trace" d="M 16,48 L 40,48"/>
+  <!-- Pads on F -->
+  <circle class="pad" cx="16" cy="18" r="4"/>
+  <circle class="pad" cx="48" cy="18" r="4"/>
+  <circle class="pad" cx="16" cy="82" r="4"/>
+  <circle class="pad" cx="40" cy="48" r="4"/>
+  <circle class="pad" cx="16" cy="48" r="3"/>
+
+  <!-- S letter from circuit traces -->
+  <!-- Top horizontal -->
+  <path class="trace" d="M 84,18 L 58,18"/>
+  <!-- Top-left vertical -->
+  <path class="trace" d="M 58,18 L 58,48"/>
+  <!-- Middle horizontal -->
+  <path class="trace" d="M 58,48 L 84,48"/>
+  <!-- Bottom-right vertical -->
+  <path class="trace" d="M 84,48 L 84,82"/>
+  <!-- Bottom horizontal -->
+  <path class="trace" d="M 84,82 L 58,82"/>
+  <!-- Pads on S -->
+  <circle class="pad" cx="84" cy="18" r="4"/>
+  <circle class="pad" cx="58" cy="18" r="4"/>
+  <circle class="pad" cx="58" cy="48" r="3"/>
+  <circle class="pad" cx="84" cy="48" r="3"/>
+  <circle class="pad" cx="84" cy="82" r="4"/>
+  <circle class="pad" cx="58" cy="82" r="4"/>
+
+  <!-- Connecting trace between F top and S top -->
+  <path class="trace" d="M 48,18 L 52,18 L 52,10 L 58,10 L 58,18" opacity="0.5" stroke-width="2"/>
+  <circle class="pad" cx="52" cy="10" r="2.5" opacity="0.5"/>
+</svg>

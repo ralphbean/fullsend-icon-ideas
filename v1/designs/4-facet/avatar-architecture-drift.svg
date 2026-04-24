@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Architecture Drift: Crystal with crack/fracture -->
+  <circle cx="40" cy="40" r="40" fill="#6366F1"/>
+  <g transform="translate(40,40)">
+    <!-- Crystal shape (tall, columnar) -->
+    <polygon points="-14,-28 -18,-4 -14,26 0,30 14,26 18,-4 14,-28 0,-32" fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Left face -->
+    <polygon points="-14,-28 -18,-4 -14,26 0,30 0,-32" fill="white" opacity="0.15"/>
+    <!-- Right face -->
+    <polygon points="14,-28 18,-4 14,26 0,30 0,-32" fill="white" opacity="0.25"/>
+    <!-- Top cap facets -->
+    <polygon points="0,-32 -14,-28 0,-24 14,-28" fill="white" opacity="0.35"/>
+    <!-- Facet division lines -->
+    <line x1="0" y1="-32" x2="0" y2="30" stroke="white" stroke-width="0.8" opacity="0.4"/>
+    <line x1="-14" y1="-28" x2="0" y2="-24" stroke="white" stroke-width="0.8" opacity="0.4"/>
+    <line x1="14" y1="-28" x2="0" y2="-24" stroke="white" stroke-width="0.8" opacity="0.4"/>
+    <!-- Fracture/crack line -->
+    <polyline points="-18,-4 -10,-8 -2,2 4,-6 10,0 18,-4" fill="none" stroke="white" stroke-width="2" opacity="0.9" stroke-linecap="round"/>
+    <!-- Small crack branches -->
+    <line x1="-2" y1="2" x2="-6" y2="8" stroke="white" stroke-width="1" opacity="0.6"/>
+    <line x1="4" y1="-6" x2="6" y2="-14" stroke="white" stroke-width="1" opacity="0.6"/>
+  </g>
+</svg>

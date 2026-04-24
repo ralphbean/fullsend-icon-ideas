@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#EC4899"/>
+  <!-- Bird building a nest - crafting/caring -->
+  <g transform="translate(40, 36)">
+    <!-- Nest - woven bowl shape -->
+    <path d="M-16,14 Q-18,8 -14,6 Q-8,10 0,10 Q8,10 14,6 Q18,8 16,14 Q8,18 0,18 Q-8,18 -16,14Z" fill="white" opacity="0.5"/>
+    <!-- Nest texture lines -->
+    <path d="M-12,10 Q-4,14 4,10" stroke="white" stroke-width="1" fill="none" opacity="0.6"/>
+    <path d="M-14,13 Q-4,16 6,12" stroke="white" stroke-width="1" fill="none" opacity="0.6"/>
+    <!-- Bird body - leaning over nest -->
+    <ellipse cx="0" cy="2" rx="6.5" ry="9" fill="white" transform="rotate(8)"/>
+    <!-- Left wing -->
+    <path d="M-5,-2 Q-14,-4 -16,4 Q-10,2 -6,1Z" fill="white"/>
+    <!-- Right wing - slightly extended, placing material -->
+    <path d="M5,0 Q14,-4 18,2 Q12,2 6,2Z" fill="white"/>
+    <!-- Head -->
+    <circle cx="1" cy="-9" r="5" fill="white"/>
+    <!-- Beak - holding nesting material -->
+    <path d="M4,-10 L9,-8 L4,-7Z" fill="#EC4899"/>
+    <!-- Small twig in beak -->
+    <line x1="8" y1="-8.5" x2="16" y2="-10" stroke="white" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+    <!-- Eye - gentle -->
+    <circle cx="2.5" cy="-10.5" r="1.1" fill="#EC4899"/>
+  </g>
+</svg>

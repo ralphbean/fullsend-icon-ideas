@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- UX Research: Arrow with person/user silhouette -->
+  <circle cx="40" cy="40" r="38" fill="#14B8A6"/>
+  <g transform="translate(40, 40)" fill="white" stroke="none">
+    <!-- User silhouette head -->
+    <circle cx="-6" cy="-12" r="7"/>
+    <!-- User silhouette body -->
+    <path d="M-18,10 C-18,-2 -14,-4 -6,-4 C2,-4 6,-2 6,10 Z"/>
+    <!-- Arrow pointing toward user (researching the user) -->
+    <polygon points="22,-8 22,8 12,0" fill="white"/>
+    <rect x="18" y="-2.5" width="10" height="5" rx="1" fill="white"/>
+    <!-- Small insight lines radiating from user -->
+    <line x1="-6" y1="-22" x2="-6" y2="-26" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    <line x1="4" y1="-20" x2="7" y2="-23" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    <line x1="-16" y1="-20" x2="-19" y2="-23" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Triage: Arrow into funnel/filter -->
+  <circle cx="40" cy="40" r="38" fill="#2563EB"/>
+  <g transform="translate(40, 40)" fill="white" stroke="white" stroke-width="0.5">
+    <!-- Arrow pointing down into funnel -->
+    <polygon points="-3,-24 3,-24 3,-10 8,-10 0,-2 -8,-10 -3,-10" fill="white"/>
+    <!-- Funnel shape -->
+    <path d="M-16,0 L16,0 L6,14 L6,22 L-6,22 L-6,14 Z" fill="none" stroke="white" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#EF4444"/>
+  <!-- Bird singing/calling - signaling/alerting -->
+  <g transform="translate(36, 40)">
+    <!-- Body - upright, chest puffed out for singing -->
+    <ellipse cx="0" cy="4" rx="7" ry="10" fill="white"/>
+    <!-- Left wing folded -->
+    <path d="M-6,0 Q-14,-2 -15,6 Q-10,4 -7,3Z" fill="white"/>
+    <!-- Right wing folded -->
+    <path d="M6,0 Q14,-2 15,6 Q10,4 7,3Z" fill="white"/>
+    <!-- Head - tilted up for singing -->
+    <circle cx="2" cy="-8" r="5" fill="white"/>
+    <!-- Beak - open, singing -->
+    <path d="M6,-9 L12,-11 L6,-7Z" fill="#EF4444"/>
+    <path d="M6,-7 L12,-5 L6,-6Z" fill="#EF4444"/>
+    <!-- Eye -->
+    <circle cx="3.5" cy="-9.5" r="1.1" fill="#EF4444"/>
+    <!-- Sound waves emanating from beak -->
+    <path d="M14,-9 Q17,-11 17,-7" stroke="white" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <path d="M17,-10 Q21,-13 21,-6" stroke="white" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.4"/>
+    <path d="M20,-11 Q25,-15 25,-5" stroke="white" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.25"/>
+    <!-- Tail -->
+    <path d="M-2,13 L-4,19 L2,19 L0,13Z" fill="white"/>
+  </g>
+</svg>

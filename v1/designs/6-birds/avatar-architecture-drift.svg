@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#A855F7"/>
+  <!-- Bird veering off course from a flock -->
+  <!-- Small flock birds in background (going straight) -->
+  <g opacity="0.4">
+    <path d="M16,22 Q13,19 10,21 L16,21.5 L22,21 Q19,19 16,22Z" fill="white"/>
+    <path d="M24,28 Q21,25 18,27 L24,27.5 L30,27 Q27,25 24,28Z" fill="white"/>
+    <path d="M12,30 Q9,27 6,29 L12,29.5 L18,29 Q15,27 12,30Z" fill="white"/>
+  </g>
+  <!-- Main bird veering off to the right -->
+  <g transform="translate(48, 44) rotate(25)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="5" ry="8" fill="white" transform="rotate(-10)"/>
+    <!-- Left wing up -->
+    <path d="M-4,-3 Q-12,-14 -18,-10 Q-10,-6 -5,-2Z" fill="white"/>
+    <!-- Right wing down -->
+    <path d="M4,-1 Q14,-6 18,0 Q12,0 5,1Z" fill="white"/>
+    <!-- Head -->
+    <circle cx="-2" cy="-9" r="4.5" fill="white"/>
+    <!-- Beak -->
+    <path d="M-5,-10 L-9,-8 L-4,-7.5Z" fill="#A855F7"/>
+    <!-- Eye -->
+    <circle cx="-3.5" cy="-10" r="1.1" fill="#A855F7"/>
+    <!-- Tail -->
+    <path d="M1,7 L4,13 L-2,13Z" fill="white"/>
+  </g>
+</svg>

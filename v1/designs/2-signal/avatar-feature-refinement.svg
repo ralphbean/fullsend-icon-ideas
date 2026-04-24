@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#CA8A04"/>
+  <!-- Rough/jagged wave on the left being smoothed to the right -->
+  <!-- Rough input wave -->
+  <path d="M 10,40 L 13,32 L 15,46 L 17,28 L 19,50 L 21,30 L 23,48 L 25,34 L 27,44 L 29,36 L 31,42 L 33,38 L 35,40" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <!-- Transition zone - arrow/funnel -->
+  <path d="M 34,30 L 38,36 L 34,30" fill="none" stroke="white" stroke-width="1" opacity="0.3"/>
+  <path d="M 34,50 L 38,44 L 34,50" fill="none" stroke="white" stroke-width="1" opacity="0.3"/>
+  <!-- Convergence lines -->
+  <line x1="34" y1="30" x2="40" y2="37" stroke="white" stroke-width="1" opacity="0.3"/>
+  <line x1="34" y1="50" x2="40" y2="43" stroke="white" stroke-width="1" opacity="0.3"/>
+  <!-- Smooth output wave -->
+  <path d="M 40,40 C 44,34 48,46 52,40 C 56,34 60,46 64,40 C 68,34 70,40 72,40" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Polish sparkle -->
+  <line x1="62" y1="24" x2="62" y2="30" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+  <line x1="59" y1="27" x2="65" y2="27" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100" width="320" height="100">
+  <defs>
+    <style>
+      .logo-text { font-family: system-ui, -apple-system, sans-serif; font-weight: 800; font-size: 42px; fill: #1E293B; }
+    </style>
+  </defs>
+  <!-- Logo text -->
+  <text x="16" y="62" class="logo-text">fullsend</text>
+  <!-- Flock of birds launching upward from the right -->
+  <!-- Bird 1 - largest, lowest -->
+  <g transform="translate(258, 52) rotate(-30)">
+    <path d="M0,0 Q-6,-8 -14,-4 L0,-2 L14,-4 Q6,-8 0,0Z" fill="#0EA5E9"/>
+  </g>
+  <!-- Bird 2 - medium, higher -->
+  <g transform="translate(272, 36) rotate(-35)">
+    <path d="M0,0 Q-5,-6.5 -11,-3 L0,-1.5 L11,-3 Q5,-6.5 0,0Z" fill="#0EA5E9"/>
+  </g>
+  <!-- Bird 3 - smaller, higher still -->
+  <g transform="translate(284, 22) rotate(-25)">
+    <path d="M0,0 Q-4,-5 -8,-2.5 L0,-1 L8,-2.5 Q4,-5 0,0Z" fill="#0EA5E9"/>
+  </g>
+  <!-- Bird 4 - smallest, highest -->
+  <g transform="translate(296, 12) rotate(-40)">
+    <path d="M0,0 Q-3,-4 -6,-2 L0,-0.8 L6,-2 Q3,-4 0,0Z" fill="#0EA5E9"/>
+  </g>
+  <!-- Bird 5 - tiny accent -->
+  <g transform="translate(264, 20) rotate(-20)">
+    <path d="M0,0 Q-2.5,-3.5 -5,-1.5 L0,-0.6 L5,-1.5 Q2.5,-3.5 0,0Z" fill="#0EA5E9" opacity="0.7"/>
+  </g>
+</svg>

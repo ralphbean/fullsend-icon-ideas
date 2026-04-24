@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#F59E0B"/>
+  <!-- Bird at the point of a V-formation - leading -->
+  <!-- V-formation trailing birds (faded) -->
+  <g opacity="0.35">
+    <!-- Left trail -->
+    <path d="M18,42 Q15,39 12,41 L18,41.5 L24,41 Q21,39 18,42Z" fill="white"/>
+    <path d="M12,50 Q9,47 6,49 L12,49.5 L18,49 Q15,47 12,50Z" fill="white"/>
+    <!-- Right trail -->
+    <path d="M56,44 Q53,41 50,43 L56,43.5 L62,43 Q59,41 56,44Z" fill="white"/>
+    <path d="M62,52 Q59,49 56,51 L62,51.5 L68,51 Q65,49 62,52Z" fill="white"/>
+  </g>
+  <!-- Lead bird - bold and prominent -->
+  <g transform="translate(38, 30) rotate(-15)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="5.5" ry="9" fill="white"/>
+    <!-- Left wing spread wide -->
+    <path d="M-4,-3 Q-14,-14 -22,-8 Q-12,-4 -5,-1Z" fill="white"/>
+    <!-- Right wing spread wide -->
+    <path d="M4,-3 Q14,-14 22,-8 Q12,-4 5,-1Z" fill="white"/>
+    <!-- Head -->
+    <circle cx="0" cy="-10" r="5" fill="white"/>
+    <!-- Beak - forward facing -->
+    <path d="M-1.5,-12 L0,-17 L1.5,-12Z" fill="#F59E0B"/>
+    <!-- Eyes -->
+    <circle cx="-2" cy="-11" r="1.1" fill="#F59E0B"/>
+    <circle cx="2" cy="-11" r="1.1" fill="#F59E0B"/>
+    <!-- Tail -->
+    <path d="M-3,8 L0,14 L3,8Z" fill="white"/>
+  </g>
+</svg>

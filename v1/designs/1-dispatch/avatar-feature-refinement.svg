@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Feature Refinement: Arrow curving back on itself (iteration loop) -->
+  <circle cx="40" cy="40" r="38" fill="#EA580C"/>
+  <g transform="translate(40, 40)" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Circular arrow (iteration/refinement loop) -->
+    <path d="M10,-14 A16,16 0 1,0 16,4" fill="none"/>
+    <!-- Arrowhead at end of loop -->
+    <polygon points="16,4 20,-4 12,-2" fill="white" stroke="none"/>
+    <!-- Inner refinement diamond/gem shape (getting refined) -->
+    <polygon points="0,-8 6,0 0,8 -6,0" fill="white" stroke="none" opacity="0.9"/>
+  </g>
+</svg>

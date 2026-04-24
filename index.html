@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fullsend Icon Design Concepts</title>
+<style>
+  :root {
+    --bg: #0f0f0f;
+    --surface: #1a1a1a;
+    --surface-hover: #222;
+    --border: #333;
+    --text: #e0e0e0;
+    --text-muted: #888;
+    --accent: #3b82f6;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  header {
+    text-align: center;
+    padding: 3rem 1rem 2rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  header h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    margin-bottom: 0.5rem;
+  }
+
+  header p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    padding: 0 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    overflow-x: auto;
+  }
+
+  nav button {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    padding: 1rem 1.25rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+    transition: color 0.2s, border-color 0.2s;
+  }
+
+  nav button:hover { color: var(--text); }
+  nav button.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+  nav button[data-view="compare"] {
+    color: var(--text-muted);
+    border-left: 1px solid var(--border);
+    margin-left: 0.5rem;
+    padding-left: 1.5rem;
+  }
+  nav button[data-view="compare"].active { color: var(--accent); border-bottom-color: var(--accent); }
+
+  .design-section { display: none; padding: 2rem 1rem; max-width: 1200px; margin: 0 auto; }
+  .design-section.active { display: block; }
+
+  .design-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .design-header h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+  }
+
+  .design-header .subtitle {
+    color: var(--text-muted);
+    font-size: 1rem;
+  }
+
+  .design-header .philosophy {
+    margin-top: 0.75rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    max-width: 700px;
+  }
+
+  .brand-row {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    margin-bottom: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .brand-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .brand-item.logo-item { flex: 1; min-width: 300px; }
+  .brand-item.icon-item { width: 180px; }
+
+  .brand-item label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+  }
+
+  .brand-item img.logo { height: 80px; width: auto; }
+  .brand-item img.icon { width: 80px; height: 80px; }
+
+  .size-previews {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-end;
+    margin-top: 0.5rem;
+  }
+  .size-previews img { border-radius: 4px; }
+  .size-preview-label { font-size: 0.65rem; color: var(--text-muted); text-align: center; }
+
+  .avatars-heading {
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .avatar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 1rem;
+  }
+
+  .avatar-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    transition: background 0.15s, border-color 0.15s;
+  }
+
+  .avatar-card:hover { background: var(--surface-hover); border-color: #444; }
+  .avatar-card img { width: 64px; height: 64px; }
+
+  .avatar-card .agent-name {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: center;
+    color: var(--text);
+    line-height: 1.3;
+  }
+
+  .compare-section { display: none; padding: 2rem 1rem; max-width: 1400px; margin: 0 auto; }
+  .compare-section.active { display: block; }
+
+  .compare-row { margin-bottom: 3rem; }
+
+  .compare-row h3 {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1rem;
+  }
+
+  .compare-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1rem;
+  }
+
+  .compare-cell {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .compare-cell .design-label {
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+  }
+
+  .compare-cell img.logo { height: 50px; width: auto; max-width: 100%; }
+  .compare-cell img.icon { width: 56px; height: 56px; }
+  .compare-cell img.avatar { width: 48px; height: 48px; }
+
+  @media (max-width: 900px) {
+    .compare-grid { grid-template-columns: repeat(3, 1fr); }
+    .avatar-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+  }
+
+  @media (max-width: 600px) {
+    .compare-grid { grid-template-columns: repeat(2, 1fr); }
+    header h1 { font-size: 1.8rem; }
+    nav button { padding: 0.75rem 0.75rem; font-size: 0.8rem; }
+  }
+
+  footer {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    border-top: 1px solid var(--border);
+    margin-top: 3rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Fullsend Design Concepts</h1>
+  <p>Six design directions for the Fullsend project logo, icon, and agent avatar suite. Browse each concept or compare them side by side.</p>
+</header>
+
+<nav id="nav">
+  <button class="active" data-view="design" data-design="1">1. Dispatch</button>
+  <button data-view="design" data-design="2">2. Signal</button>
+  <button data-view="design" data-design="3">3. Constellation</button>
+  <button data-view="design" data-design="4">4. Facet</button>
+  <button data-view="design" data-design="5">5. Circuit</button>
+  <button data-view="design" data-design="6">6. Birds</button>
+  <button data-view="compare">Compare All</button>
+</nav>
+
+<main>
+  <section class="design-section active" data-design="1">
+    <div class="design-header">
+      <h2>The Dispatch</h2>
+      <div class="subtitle">Arrow / Send Motif</div>
+      <div class="philosophy">Bold geometric arrows evoking "full send" &mdash; launching, dispatching, going all-in. Forward motion and decisive action. Electric blue on deep navy.</div>
+    </div>
+    <div class="brand-row">
+      <div class="brand-item logo-item"><label>Logo</label><img class="logo" src="v1/designs/1-dispatch/logo.svg" alt="Dispatch logo"></div>
+      <div class="brand-item icon-item">
+        <label>Icon</label><img class="icon" src="v1/designs/1-dispatch/icon.svg" alt="Dispatch icon">
+        <div class="size-previews">
+          <div><img src="v1/designs/1-dispatch/icon.svg" width="48" height="48"><div class="size-preview-label">48px</div></div>
+          <div><img src="v1/designs/1-dispatch/icon.svg" width="32" height="32"><div class="size-preview-label">32px</div></div>
+          <div><img src="v1/designs/1-dispatch/icon.svg" width="16" height="16"><div class="size-preview-label">16px</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="avatars-heading">Agent Avatars</div>
+    <div class="avatar-grid">
+      <div class="avatar-card"><img src="v1/designs/1-dispatch/avatar-triage.svg" alt="Triage"><div class="agent-name">Triage</div></div>
+      <div class="avatar-card"><img src="v1/designs/1-dispatch/avatar-code.svg" alt="Code"><div class="agent-name">Code</div></div>
+      <div class="avatar-card"><img src="v1/designs/1-dispatch/avatar-review.svg" alt="Review"><div class="agent-name">Review</div></div>
+      <div class="avatar-card"><img src="v1/designs/1-dispatch/avatar-architecture-drift.svg" alt="Architecture Drift"><div class="agent-name">Architecture Drift</div></div>
+      <div class="avatar-card"><img src="v1/designs/1-dispatch/avatar-prioritization.svg" alt="Prioritization"><div class="agent-name">Prioritization</div></div>
+      <div class="avatar-card"><img src="v1/designs/1-dispatch/avatar-feature-refinement.svg" alt="Feature Refinement"><div class="agent-name">Feature Refinement</div></div>
+      <div class="avatar-card"><img src="v1/designs/1-dispatch/avatar-technology-research.svg" alt="Technology Research"><div class="agent-name">Technology Research</div></div>
+      <div class="avatar-card"><img src="v1/designs/1-dispatch/avatar-ux-research.svg" alt="UX Research"><div class="agent-name">UX Research</div></div>
+      <div class="avatar-card"><img src="v1/designs/1-dispatch/avatar-upstreaming.svg" alt="Upstreaming"><div class="agent-name">Upstreaming</div></div>
+      <div class="avatar-card"><img src="v1/designs/1-dispatch/avatar-production-feedback.svg" alt="Production Feedback"><div class="agent-name">Production Feedback</div></div>
+    </div>
+  </section>
+
+  <section class="design-section" data-design="2">
+    <div class="design-header">
+      <h2>The Signal</h2>
+      <div class="subtitle">Waveform / Pulse Motif</div>
+      <div class="philosophy">Dynamic waveforms and signal pulses representing the flow of information through the agent network. Oscilloscopes, data streams, broadcasting. Vibrant green on dark charcoal.</div>
+    </div>
+    <div class="brand-row">
+      <div class="brand-item logo-item"><label>Logo</label><img class="logo" src="v1/designs/2-signal/logo.svg" alt="Signal logo"></div>
+      <div class="brand-item icon-item">
+        <label>Icon</label><img class="icon" src="v1/designs/2-signal/icon.svg" alt="Signal icon">
+        <div class="size-previews">
+          <div><img src="v1/designs/2-signal/icon.svg" width="48" height="48"><div class="size-preview-label">48px</div></div>
+          <div><img src="v1/designs/2-signal/icon.svg" width="32" height="32"><div class="size-preview-label">32px</div></div>
+          <div><img src="v1/designs/2-signal/icon.svg" width="16" height="16"><div class="size-preview-label">16px</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="avatars-heading">Agent Avatars</div>
+    <div class="avatar-grid">
+      <div class="avatar-card"><img src="v1/designs/2-signal/avatar-triage.svg" alt="Triage"><div class="agent-name">Triage</div></div>
+      <div class="avatar-card"><img src="v1/designs/2-signal/avatar-code.svg" alt="Code"><div class="agent-name">Code</div></div>
+      <div class="avatar-card"><img src="v1/designs/2-signal/avatar-review.svg" alt="Review"><div class="agent-name">Review</div></div>
+      <div class="avatar-card"><img src="v1/designs/2-signal/avatar-architecture-drift.svg" alt="Architecture Drift"><div class="agent-name">Architecture Drift</div></div>
+      <div class="avatar-card"><img src="v1/designs/2-signal/avatar-prioritization.svg" alt="Prioritization"><div class="agent-name">Prioritization</div></div>
+      <div class="avatar-card"><img src="v1/designs/2-signal/avatar-feature-refinement.svg" alt="Feature Refinement"><div class="agent-name">Feature Refinement</div></div>
+      <div class="avatar-card"><img src="v1/designs/2-signal/avatar-technology-research.svg" alt="Technology Research"><div class="agent-name">Technology Research</div></div>
+      <div class="avatar-card"><img src="v1/designs/2-signal/avatar-ux-research.svg" alt="UX Research"><div class="agent-name">UX Research</div></div>
+      <div class="avatar-card"><img src="v1/designs/2-signal/avatar-upstreaming.svg" alt="Upstreaming"><div class="agent-name">Upstreaming</div></div>
+      <div class="avatar-card"><img src="v1/designs/2-signal/avatar-production-feedback.svg" alt="Production Feedback"><div class="agent-name">Production Feedback</div></div>
+    </div>
+  </section>
+
+  <section class="design-section" data-design="3">
+    <div class="design-header">
+      <h2>The Constellation</h2>
+      <div class="subtitle">Node / Graph Motif</div>
+      <div class="philosophy">Interconnected nodes forming patterns &mdash; like star constellations or network graphs. Represents "the repo is the coordinator" and multi-agent collaboration. Gold/amber nodes on deep purple.</div>
+    </div>
+    <div class="brand-row">
+      <div class="brand-item logo-item"><label>Logo</label><img class="logo" src="v1/designs/3-constellation/logo.svg" alt="Constellation logo"></div>
+      <div class="brand-item icon-item">
+        <label>Icon</label><img class="icon" src="v1/designs/3-constellation/icon.svg" alt="Constellation icon">
+        <div class="size-previews">
+          <div><img src="v1/designs/3-constellation/icon.svg" width="48" height="48"><div class="size-preview-label">48px</div></div>
+          <div><img src="v1/designs/3-constellation/icon.svg" width="32" height="32"><div class="size-preview-label">32px</div></div>
+          <div><img src="v1/designs/3-constellation/icon.svg" width="16" height="16"><div class="size-preview-label">16px</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="avatars-heading">Agent Avatars</div>
+    <div class="avatar-grid">
+      <div class="avatar-card"><img src="v1/designs/3-constellation/avatar-triage.svg" alt="Triage"><div class="agent-name">Triage</div></div>
+      <div class="avatar-card"><img src="v1/designs/3-constellation/avatar-code.svg" alt="Code"><div class="agent-name">Code</div></div>
+      <div class="avatar-card"><img src="v1/designs/3-constellation/avatar-review.svg" alt="Review"><div class="agent-name">Review</div></div>
+      <div class="avatar-card"><img src="v1/designs/3-constellation/avatar-architecture-drift.svg" alt="Architecture Drift"><div class="agent-name">Architecture Drift</div></div>
+      <div class="avatar-card"><img src="v1/designs/3-constellation/avatar-prioritization.svg" alt="Prioritization"><div class="agent-name">Prioritization</div></div>
+      <div class="avatar-card"><img src="v1/designs/3-constellation/avatar-feature-refinement.svg" alt="Feature Refinement"><div class="agent-name">Feature Refinement</div></div>
+      <div class="avatar-card"><img src="v1/designs/3-constellation/avatar-technology-research.svg" alt="Technology Research"><div class="agent-name">Technology Research</div></div>
+      <div class="avatar-card"><img src="v1/designs/3-constellation/avatar-ux-research.svg" alt="UX Research"><div class="agent-name">UX Research</div></div>
+      <div class="avatar-card"><img src="v1/designs/3-constellation/avatar-upstreaming.svg" alt="Upstreaming"><div class="agent-name">Upstreaming</div></div>
+      <div class="avatar-card"><img src="v1/designs/3-constellation/avatar-production-feedback.svg" alt="Production Feedback"><div class="agent-name">Production Feedback</div></div>
+    </div>
+  </section>
+
+  <section class="design-section" data-design="4">
+    <div class="design-header">
+      <h2>The Facet</h2>
+      <div class="subtitle">Geometric Crystal Motif</div>
+      <div class="philosophy">Faceted gems and crystals representing security layers, transparency, and earned trust. Low-poly prisms and diamond cuts. Teal and gold on slate gray.</div>
+    </div>
+    <div class="brand-row">
+      <div class="brand-item logo-item"><label>Logo</label><img class="logo" src="v1/designs/4-facet/logo.svg" alt="Facet logo"></div>
+      <div class="brand-item icon-item">
+        <label>Icon</label><img class="icon" src="v1/designs/4-facet/icon.svg" alt="Facet icon">
+        <div class="size-previews">
+          <div><img src="v1/designs/4-facet/icon.svg" width="48" height="48"><div class="size-preview-label">48px</div></div>
+          <div><img src="v1/designs/4-facet/icon.svg" width="32" height="32"><div class="size-preview-label">32px</div></div>
+          <div><img src="v1/designs/4-facet/icon.svg" width="16" height="16"><div class="size-preview-label">16px</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="avatars-heading">Agent Avatars</div>
+    <div class="avatar-grid">
+      <div class="avatar-card"><img src="v1/designs/4-facet/avatar-triage.svg" alt="Triage"><div class="agent-name">Triage</div></div>
+      <div class="avatar-card"><img src="v1/designs/4-facet/avatar-code.svg" alt="Code"><div class="agent-name">Code</div></div>
+      <div class="avatar-card"><img src="v1/designs/4-facet/avatar-review.svg" alt="Review"><div class="agent-name">Review</div></div>
+      <div class="avatar-card"><img src="v1/designs/4-facet/avatar-architecture-drift.svg" alt="Architecture Drift"><div class="agent-name">Architecture Drift</div></div>
+      <div class="avatar-card"><img src="v1/designs/4-facet/avatar-prioritization.svg" alt="Prioritization"><div class="agent-name">Prioritization</div></div>
+      <div class="avatar-card"><img src="v1/designs/4-facet/avatar-feature-refinement.svg" alt="Feature Refinement"><div class="agent-name">Feature Refinement</div></div>
+      <div class="avatar-card"><img src="v1/designs/4-facet/avatar-technology-research.svg" alt="Technology Research"><div class="agent-name">Technology Research</div></div>
+      <div class="avatar-card"><img src="v1/designs/4-facet/avatar-ux-research.svg" alt="UX Research"><div class="agent-name">UX Research</div></div>
+      <div class="avatar-card"><img src="v1/designs/4-facet/avatar-upstreaming.svg" alt="Upstreaming"><div class="agent-name">Upstreaming</div></div>
+      <div class="avatar-card"><img src="v1/designs/4-facet/avatar-production-feedback.svg" alt="Production Feedback"><div class="agent-name">Production Feedback</div></div>
+    </div>
+  </section>
+
+  <section class="design-section" data-design="5">
+    <div class="design-header">
+      <h2>The Circuit</h2>
+      <div class="subtitle">Board Trace Motif</div>
+      <div class="philosophy">Circuit board traces and connection points representing the systems-thinking, stocks-and-flows model. PCB traces, solder pads, Manhattan routing. Coral/orange on dark navy.</div>
+    </div>
+    <div class="brand-row">
+      <div class="brand-item logo-item"><label>Logo</label><img class="logo" src="v1/designs/5-circuit/logo.svg" alt="Circuit logo"></div>
+      <div class="brand-item icon-item">
+        <label>Icon</label><img class="icon" src="v1/designs/5-circuit/icon.svg" alt="Circuit icon">
+        <div class="size-previews">
+          <div><img src="v1/designs/5-circuit/icon.svg" width="48" height="48"><div class="size-preview-label">48px</div></div>
+          <div><img src="v1/designs/5-circuit/icon.svg" width="32" height="32"><div class="size-preview-label">32px</div></div>
+          <div><img src="v1/designs/5-circuit/icon.svg" width="16" height="16"><div class="size-preview-label">16px</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="avatars-heading">Agent Avatars</div>
+    <div class="avatar-grid">
+      <div class="avatar-card"><img src="v1/designs/5-circuit/avatar-triage.svg" alt="Triage"><div class="agent-name">Triage</div></div>
+      <div class="avatar-card"><img src="v1/designs/5-circuit/avatar-code.svg" alt="Code"><div class="agent-name">Code</div></div>
+      <div class="avatar-card"><img src="v1/designs/5-circuit/avatar-review.svg" alt="Review"><div class="agent-name">Review</div></div>
+      <div class="avatar-card"><img src="v1/designs/5-circuit/avatar-architecture-drift.svg" alt="Architecture Drift"><div class="agent-name">Architecture Drift</div></div>
+      <div class="avatar-card"><img src="v1/designs/5-circuit/avatar-prioritization.svg" alt="Prioritization"><div class="agent-name">Prioritization</div></div>
+      <div class="avatar-card"><img src="v1/designs/5-circuit/avatar-feature-refinement.svg" alt="Feature Refinement"><div class="agent-name">Feature Refinement</div></div>
+      <div class="avatar-card"><img src="v1/designs/5-circuit/avatar-technology-research.svg" alt="Technology Research"><div class="agent-name">Technology Research</div></div>
+      <div class="avatar-card"><img src="v1/designs/5-circuit/avatar-ux-research.svg" alt="UX Research"><div class="agent-name">UX Research</div></div>
+      <div class="avatar-card"><img src="v1/designs/5-circuit/avatar-upstreaming.svg" alt="Upstreaming"><div class="agent-name">Upstreaming</div></div>
+      <div class="avatar-card"><img src="v1/designs/5-circuit/avatar-production-feedback.svg" alt="Production Feedback"><div class="agent-name">Production Feedback</div></div>
+    </div>
+  </section>
+
+  <section class="design-section" data-design="6">
+    <div class="design-header">
+      <h2>Birds Taking Flight</h2>
+      <div class="subtitle">Murmuration / Flock Motif</div>
+      <div class="philosophy">Stylized birds launching upward &mdash; freedom, autonomy, coordination, and bold "full send" energy. Murmurations and V-formations. Each agent is a unique bird pose. Sky blue on dark slate.</div>
+    </div>
+    <div class="brand-row">
+      <div class="brand-item logo-item"><label>Logo</label><img class="logo" src="v1/designs/6-birds/logo.svg" alt="Birds logo"></div>
+      <div class="brand-item icon-item">
+        <label>Icon</label><img class="icon" src="v1/designs/6-birds/icon.svg" alt="Birds icon">
+        <div class="size-previews">
+          <div><img src="v1/designs/6-birds/icon.svg" width="48" height="48"><div class="size-preview-label">48px</div></div>
+          <div><img src="v1/designs/6-birds/icon.svg" width="32" height="32"><div class="size-preview-label">32px</div></div>
+          <div><img src="v1/designs/6-birds/icon.svg" width="16" height="16"><div class="size-preview-label">16px</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="avatars-heading">Agent Avatars</div>
+    <div class="avatar-grid">
+      <div class="avatar-card"><img src="v1/designs/6-birds/avatar-triage.svg" alt="Triage"><div class="agent-name">Triage</div></div>
+      <div class="avatar-card"><img src="v1/designs/6-birds/avatar-code.svg" alt="Code"><div class="agent-name">Code</div></div>
+      <div class="avatar-card"><img src="v1/designs/6-birds/avatar-review.svg" alt="Review"><div class="agent-name">Review</div></div>
+      <div class="avatar-card"><img src="v1/designs/6-birds/avatar-architecture-drift.svg" alt="Architecture Drift"><div class="agent-name">Architecture Drift</div></div>
+      <div class="avatar-card"><img src="v1/designs/6-birds/avatar-prioritization.svg" alt="Prioritization"><div class="agent-name">Prioritization</div></div>
+      <div class="avatar-card"><img src="v1/designs/6-birds/avatar-feature-refinement.svg" alt="Feature Refinement"><div class="agent-name">Feature Refinement</div></div>
+      <div class="avatar-card"><img src="v1/designs/6-birds/avatar-technology-research.svg" alt="Technology Research"><div class="agent-name">Technology Research</div></div>
+      <div class="avatar-card"><img src="v1/designs/6-birds/avatar-ux-research.svg" alt="UX Research"><div class="agent-name">UX Research</div></div>
+      <div class="avatar-card"><img src="v1/designs/6-birds/avatar-upstreaming.svg" alt="Upstreaming"><div class="agent-name">Upstreaming</div></div>
+      <div class="avatar-card"><img src="v1/designs/6-birds/avatar-production-feedback.svg" alt="Production Feedback"><div class="agent-name">Production Feedback</div></div>
+    </div>
+  </section>
+
+  <section class="compare-section" data-view="compare">
+    <div class="compare-row">
+      <h3>Logos</h3>
+      <div class="compare-grid">
+        <div class="compare-cell"><div class="design-label">1. Dispatch</div><img class="logo" src="v1/designs/1-dispatch/logo.svg"></div>
+        <div class="compare-cell"><div class="design-label">2. Signal</div><img class="logo" src="v1/designs/2-signal/logo.svg"></div>
+        <div class="compare-cell"><div class="design-label">3. Constellation</div><img class="logo" src="v1/designs/3-constellation/logo.svg"></div>
+        <div class="compare-cell"><div class="design-label">4. Facet</div><img class="logo" src="v1/designs/4-facet/logo.svg"></div>
+        <div class="compare-cell"><div class="design-label">5. Circuit</div><img class="logo" src="v1/designs/5-circuit/logo.svg"></div>
+        <div class="compare-cell"><div class="design-label">6. Birds</div><img class="logo" src="v1/designs/6-birds/logo.svg"></div>
+      </div>
+    </div>
+    <div class="compare-row">
+      <h3>Icons</h3>
+      <div class="compare-grid">
+        <div class="compare-cell"><div class="design-label">1. Dispatch</div><img class="icon" src="v1/designs/1-dispatch/icon.svg"></div>
+        <div class="compare-cell"><div class="design-label">2. Signal</div><img class="icon" src="v1/designs/2-signal/icon.svg"></div>
+        <div class="compare-cell"><div class="design-label">3. Constellation</div><img class="icon" src="v1/designs/3-constellation/icon.svg"></div>
+        <div class="compare-cell"><div class="design-label">4. Facet</div><img class="icon" src="v1/designs/4-facet/icon.svg"></div>
+        <div class="compare-cell"><div class="design-label">5. Circuit</div><img class="icon" src="v1/designs/5-circuit/icon.svg"></div>
+        <div class="compare-cell"><div class="design-label">6. Birds</div><img class="icon" src="v1/designs/6-birds/icon.svg"></div>
+      </div>
+    </div>
+    <div class="compare-row" id="compare-avatars-section">
+      <h3>Agent Avatars &mdash; <select id="agent-select" style="background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:0.25rem 0.5rem;font-size:0.85rem;"></select></h3>
+      <div class="compare-grid" id="agent-compare-grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Fullsend Icon Design Concepts &mdash; Generated for review and comparison.
+</footer>
+
+<script>
+const designs = [
+  { id: '1', name: 'Dispatch', dir: '1-dispatch' },
+  { id: '2', name: 'Signal', dir: '2-signal' },
+  { id: '3', name: 'Constellation', dir: '3-constellation' },
+  { id: '4', name: 'Facet', dir: '4-facet' },
+  { id: '5', name: 'Circuit', dir: '5-circuit' },
+  { id: '6', name: 'Birds', dir: '6-birds' },
+];
+
+const agents = [
+  { file: 'avatar-triage.svg', name: 'Triage' },
+  { file: 'avatar-code.svg', name: 'Code' },
+  { file: 'avatar-review.svg', name: 'Review' },
+  { file: 'avatar-architecture-drift.svg', name: 'Architecture Drift' },
+  { file: 'avatar-prioritization.svg', name: 'Prioritization' },
+  { file: 'avatar-feature-refinement.svg', name: 'Feature Refinement' },
+  { file: 'avatar-technology-research.svg', name: 'Technology Research' },
+  { file: 'avatar-ux-research.svg', name: 'UX Research' },
+  { file: 'avatar-upstreaming.svg', name: 'Upstreaming' },
+  { file: 'avatar-production-feedback.svg', name: 'Production Feedback' },
+];
+
+// Populate agent selector
+const agentSelect = document.getElementById('agent-select');
+agents.forEach(function(a, i) {
+  const opt = document.createElement('option');
+  opt.value = i;
+  opt.textContent = a.name;
+  agentSelect.appendChild(opt);
+});
+
+function renderAgentCompare(agentIndex) {
+  const grid = document.getElementById('agent-compare-grid');
+  while (grid.firstChild) grid.removeChild(grid.firstChild);
+  const agent = agents[agentIndex];
+  designs.forEach(function(d) {
+    const cell = document.createElement('div');
+    cell.className = 'compare-cell';
+    const label = document.createElement('div');
+    label.className = 'design-label';
+    label.textContent = d.id + '. ' + d.name;
+    const img = document.createElement('img');
+    img.className = 'avatar';
+    img.src = 'v1/designs/' + d.dir + '/' + agent.file;
+    img.alt = agent.name;
+    cell.appendChild(label);
+    cell.appendChild(img);
+    grid.appendChild(cell);
+  });
+}
+
+agentSelect.addEventListener('change', function(e) {
+  renderAgentCompare(parseInt(e.target.value));
+});
+renderAgentCompare(0);
+
+// Tab navigation
+const nav = document.getElementById('nav');
+nav.addEventListener('click', function(e) {
+  const btn = e.target.closest('button');
+  if (!btn) return;
+
+  nav.querySelectorAll('button').forEach(function(b) { b.classList.remove('active'); });
+  btn.classList.add('active');
+
+  document.querySelectorAll('.design-section, .compare-section').forEach(function(s) { s.classList.remove('active'); });
+
+  if (btn.dataset.view === 'compare') {
+    document.querySelector('.compare-section').classList.add('active');
+  } else {
+    document.querySelector('.design-section[data-design="' + btn.dataset.design + '"]').classList.add('active');
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <circle cx="40" cy="40" r="40" fill="#E11D48"/>
+  <!-- Production Feedback: circular feedback loop of connected nodes -->
+  <g stroke="white" stroke-width="1.2" stroke-opacity="0.8">
+    <!-- Outer loop -->
+    <line x1="40" y1="12" x2="56" y2="18"/>
+    <line x1="56" y1="18" x2="65" y2="32"/>
+    <line x1="65" y1="32" x2="65" y2="48"/>
+    <line x1="65" y1="48" x2="56" y2="62"/>
+    <line x1="56" y1="62" x2="40" y2="68"/>
+    <line x1="40" y1="68" x2="24" y2="62"/>
+    <line x1="24" y1="62" x2="15" y2="48"/>
+    <line x1="15" y1="48" x2="15" y2="32"/>
+    <line x1="15" y1="32" x2="24" y2="18"/>
+    <line x1="24" y1="18" x2="40" y2="12"/>
+    <!-- Inner connections (feedback shortcuts) -->
+    <line x1="40" y1="12" x2="40" y2="30"/>
+    <line x1="65" y1="32" x2="52" y2="36"/>
+    <line x1="65" y1="48" x2="52" y2="44"/>
+    <line x1="40" y1="68" x2="40" y2="50"/>
+    <line x1="15" y1="48" x2="28" y2="44"/>
+    <line x1="15" y1="32" x2="28" y2="36"/>
+    <!-- Inner loop -->
+    <line x1="40" y1="30" x2="52" y2="36"/>
+    <line x1="52" y1="36" x2="52" y2="44"/>
+    <line x1="52" y1="44" x2="40" y2="50"/>
+    <line x1="40" y1="50" x2="28" y2="44"/>
+    <line x1="28" y1="44" x2="28" y2="36"/>
+    <line x1="28" y1="36" x2="40" y2="30"/>
+  </g>
+  <g fill="white">
+    <!-- Outer loop nodes -->
+    <circle cx="40" cy="12" r="3"/>
+    <circle cx="56" cy="18" r="2.5"/>
+    <circle cx="65" cy="32" r="2.5"/>
+    <circle cx="65" cy="48" r="2.5"/>
+    <circle cx="56" cy="62" r="2.5"/>
+    <circle cx="40" cy="68" r="3"/>
+    <circle cx="24" cy="62" r="2.5"/>
+    <circle cx="15" cy="48" r="2.5"/>
+    <circle cx="15" cy="32" r="2.5"/>
+    <circle cx="24" cy="18" r="2.5"/>
+    <!-- Inner loop nodes -->
+    <circle cx="40" cy="30" r="2.5"/>
+    <circle cx="52" cy="36" r="2"/>
+    <circle cx="52" cy="44" r="2"/>
+    <circle cx="40" cy="50" r="2.5"/>
+    <circle cx="28" cy="44" r="2"/>
+    <circle cx="28" cy="36" r="2"/>
+  </g>
+</svg>

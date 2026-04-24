@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Review: Arrow with checkmark/magnifying glass -->
+  <circle cx="40" cy="40" r="38" fill="#EAB308"/>
+  <g transform="translate(40, 40)" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Magnifying glass circle -->
+    <circle cx="-6" cy="-4" r="12" fill="none"/>
+    <!-- Magnifying glass handle (angled as arrow) -->
+    <line x1="3" y1="5" x2="16" y2="18"/>
+    <!-- Arrow tip on handle -->
+    <polyline points="12,14 16,18 12,18" stroke-width="2.5" fill="none"/>
+    <!-- Checkmark inside lens -->
+    <polyline points="-12,-4 -8,2 0,-8" stroke-width="2.5"/>
+  </g>
+</svg>

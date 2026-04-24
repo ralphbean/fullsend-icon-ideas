@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#F43F5E"/>
+  <!-- Bird in steep power dive - decisive action -->
+  <g transform="translate(40, 36) rotate(45)">
+    <!-- Body - streamlined -->
+    <ellipse cx="0" cy="0" rx="4.5" ry="10" fill="white"/>
+    <!-- Left wing - swept back for speed -->
+    <path d="M-3,-4 Q-18,-2 -22,6 Q-12,2 -4,0Z" fill="white"/>
+    <!-- Right wing - swept back -->
+    <path d="M3,-4 Q18,-2 22,6 Q12,2 4,0Z" fill="white"/>
+    <!-- Head -->
+    <circle cx="0" cy="-11" r="4.5" fill="white"/>
+    <!-- Beak - pointed forward in dive -->
+    <path d="M-1.5,-13 L0,-18 L1.5,-13Z" fill="#F43F5E"/>
+    <!-- Eye -->
+    <circle cx="-1.5" cy="-12" r="1" fill="#F43F5E"/>
+    <circle cx="1.5" cy="-12" r="1" fill="#F43F5E"/>
+    <!-- Tail feathers -->
+    <path d="M-3,9 L-5,16 L0,12 L5,16 L3,9Z" fill="white"/>
+  </g>
+</svg>

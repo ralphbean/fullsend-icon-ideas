@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#EF4444"/>
+  <!-- Heartbeat / monitoring pulse (ECG-style) -->
+  <!-- Flat line, then sharp heartbeat spikes, then flat -->
+  <path d="M 8,42 L 18,42 L 22,42 L 24,42 L 26,38 L 28,42 L 30,42 L 32,42 L 34,48 L 36,20 L 38,54 L 40,36 L 42,42 L 46,42 L 48,42 L 50,38 L 52,42 L 54,42 L 56,42 L 58,48 L 60,20 L 62,54 L 64,36 L 66,42 L 72,42" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Subtle glow on the main peaks -->
+  <circle cx="36" cy="20" r="3" fill="white" opacity="0.15"/>
+  <circle cx="60" cy="20" r="3" fill="white" opacity="0.15"/>
+  <!-- Monitor dots / data points -->
+  <circle cx="18" cy="56" r="1.5" fill="white" opacity="0.3"/>
+  <circle cx="24" cy="56" r="1.5" fill="white" opacity="0.5"/>
+  <circle cx="30" cy="56" r="1.5" fill="white" opacity="0.3"/>
+  <circle cx="36" cy="56" r="1.5" fill="white" opacity="0.7"/>
+  <circle cx="42" cy="56" r="1.5" fill="white" opacity="0.3"/>
+  <circle cx="48" cy="56" r="1.5" fill="white" opacity="0.5"/>
+  <circle cx="54" cy="56" r="1.5" fill="white" opacity="0.3"/>
+  <circle cx="60" cy="56" r="1.5" fill="white" opacity="0.7"/>
+</svg>

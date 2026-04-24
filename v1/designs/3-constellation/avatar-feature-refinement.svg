@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <circle cx="40" cy="40" r="40" fill="#22C55E"/>
+  <!-- Feature Refinement: spiral pattern of connected nodes -->
+  <g stroke="white" stroke-width="1.2" stroke-opacity="0.8">
+    <!-- Spiral path through nodes -->
+    <line x1="40" y1="12" x2="58" y2="20"/>
+    <line x1="58" y1="20" x2="65" y2="38"/>
+    <line x1="65" y1="38" x2="58" y2="52"/>
+    <line x1="58" y1="52" x2="42" y2="60"/>
+    <line x1="42" y1="60" x2="28" y2="52"/>
+    <line x1="28" y1="52" x2="24" y2="40"/>
+    <line x1="24" y1="40" x2="30" y2="30"/>
+    <line x1="30" y1="30" x2="40" y2="26"/>
+    <line x1="40" y1="26" x2="50" y2="30"/>
+    <line x1="50" y1="30" x2="52" y2="40"/>
+    <line x1="52" y1="40" x2="48" y2="47"/>
+    <line x1="48" y1="47" x2="40" y2="48"/>
+    <line x1="40" y1="48" x2="36" y2="42"/>
+    <line x1="36" y1="42" x2="40" y2="37"/>
+  </g>
+  <g fill="white">
+    <!-- Outer spiral nodes (larger) -->
+    <circle cx="40" cy="12" r="3"/>
+    <circle cx="58" cy="20" r="2.5"/>
+    <circle cx="65" cy="38" r="2.5"/>
+    <circle cx="58" cy="52" r="2.5"/>
+    <circle cx="42" cy="60" r="2.5"/>
+    <circle cx="28" cy="52" r="2.5"/>
+    <circle cx="24" cy="40" r="2.5"/>
+    <circle cx="30" cy="30" r="2.5"/>
+    <!-- Inner spiral nodes (smaller - refined) -->
+    <circle cx="40" cy="26" r="2"/>
+    <circle cx="50" cy="30" r="2"/>
+    <circle cx="52" cy="40" r="2"/>
+    <circle cx="48" cy="47" r="2"/>
+    <circle cx="40" cy="48" r="2"/>
+    <circle cx="36" cy="42" r="2"/>
+    <!-- Center point -->
+    <circle cx="40" cy="37" r="3.5"/>
+  </g>
+</svg>

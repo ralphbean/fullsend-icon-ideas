@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#6366F1"/>
+  <!-- Bird soaring with outstretched wings - exploration -->
+  <g transform="translate(40, 42)">
+    <!-- Body - horizontal glide -->
+    <ellipse cx="0" cy="0" rx="8" ry="4.5" fill="white"/>
+    <!-- Left wing - fully outstretched, soaring -->
+    <path d="M-6,-2 Q-16,-16 -28,-12 Q-20,-6 -8,0Z" fill="white"/>
+    <!-- Right wing - fully outstretched -->
+    <path d="M6,-2 Q16,-16 28,-12 Q20,-6 8,0Z" fill="white"/>
+    <!-- Wing tips - slight upturn for soaring -->
+    <path d="M-28,-12 Q-30,-14 -30,-17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M28,-12 Q30,-14 30,-17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- Head -->
+    <circle cx="-9" cy="-2" r="4.5" fill="white"/>
+    <!-- Beak -->
+    <path d="M-13,-3 L-18,-2.5 L-13,-1Z" fill="#6366F1"/>
+    <!-- Eye -->
+    <circle cx="-10.5" cy="-3" r="1.1" fill="#6366F1"/>
+    <!-- Tail - spread for lift -->
+    <path d="M7,2 Q14,4 16,10 Q10,6 8,4Z" fill="white"/>
+    <path d="M7,2 Q14,0 18,4 Q12,4 8,3Z" fill="white"/>
+  </g>
+</svg>
