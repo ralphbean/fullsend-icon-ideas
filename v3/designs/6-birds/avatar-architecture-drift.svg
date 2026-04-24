@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>Architecture drift avatar - bird breaking from formation</title>
+  <circle cx="40" cy="40" r="40" fill="#A855F7"/>
+  <!-- Bird breaking sharply - angular, twisting, bold forked tail -->
+  <g transform="translate(40, 40) rotate(30)">
+    <!-- Body - angular wedge, twisting -->
+    <path d="M-4,8 L0,-6 L5,8 L1,5Z" fill="#F5F3FF"/>
+    <!-- Left wing - one wing high, banking hard -->
+    <path d="M-3,-3 L-16,-18 L-22,-8 L-5,1Z" fill="white"/>
+    <!-- Right wing - one low, angular -->
+    <path d="M4,0 L18,-6 L22,4 L5,2Z" fill="white"/>
+    <!-- Wing spars - bold -->
+    <path d="M-4,0 L-18,-12" stroke="#7C3AED" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <path d="M5,1 L18,-2" stroke="#7C3AED" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <!-- Head - angular -->
+    <path d="M-4,-7 L-1,-11 L3,-7 L0,-4Z" fill="white"/>
+    <!-- Jagged crest - LARGE, 10+ units, spiky -->
+    <path d="M-3,-11 L-2,-19 L0,-13 L1,-18 L3,-11Z" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.2"/>
+    <!-- Beak -->
+    <path d="M-4,-8 L-10,-6 L-3,-5Z" fill="#7C3AED"/>
+    <!-- Eye -->
+    <circle cx="-1" cy="-9" r="1.5" fill="#7C3AED"/>
+    <!-- Forked tail - BOLD, 12+ units, distinctive -->
+    <path d="M-2,8 L-7,20 L0,13Z" fill="#EDE9FE"/>
+    <path d="M2,8 L7,20 L0,13Z" fill="white"/>
+  </g>
+  <!-- Directional arrow showing divergence - bolder -->
+  <path d="M14,22 Q12,18 12,14" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <path d="M12,14 L9,18 L15,17Z" fill="white" opacity="0.6"/>
+</svg>

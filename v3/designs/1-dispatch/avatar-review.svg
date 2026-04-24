@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Review: Magnifying glass with dispatch mark inside -->
+  <circle cx="40" cy="40" r="38" fill="#EAB308"/>
+  <g transform="translate(40, 40)" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Magnifying glass circle -->
+    <circle cx="-4" cy="-4" r="14"/>
+    <!-- Handle -->
+    <line x1="6" y1="6" x2="20" y2="20"/>
+  </g>
+  <!-- Canonical dispatch mark inside lens -->
+  <polygon points="30,30 42,36 30,42" fill="white"/>
+</svg>

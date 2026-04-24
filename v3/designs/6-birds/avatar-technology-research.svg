@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>Technology research avatar - albatross soaring at high speed</title>
+  <circle cx="40" cy="40" r="40" fill="#6366F1"/>
+  <!-- Albatross soaring - angular, vast wingspan, bold wing-tip curls -->
+  <g transform="translate(40, 42)">
+    <!-- Body - angular wedge, horizontal -->
+    <path d="M-8,4 L-3,-3 L6,-2 L10,4Z" fill="#EEF2FF"/>
+    <!-- Left wing - massive span, angular -->
+    <path d="M-6,-1 L-18,-16 L-32,-10 L-8,2Z" fill="white"/>
+    <!-- Right wing - massive span, angular -->
+    <path d="M6,-1 L18,-16 L32,-10 L8,2Z" fill="white"/>
+    <!-- Wing spars - bold -->
+    <path d="M-8,1 L-24,-10" stroke="#4F46E5" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <path d="M8,1 L24,-10" stroke="#4F46E5" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <!-- Wing tip curls - LARGE, 10+ units, distinctive soaring marker -->
+    <path d="M-32,-10 L-34,-14 L-32,-20" stroke="white" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M32,-10 L34,-14 L32,-20" stroke="white" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <!-- Secondary curl feathers -->
+    <path d="M-30,-9 L-32,-12 L-30,-17" stroke="#E0E7FF" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M30,-9 L32,-12 L30,-17" stroke="#E0E7FF" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- Head - angular -->
+    <path d="M-12,-4 L-8,-7 L-5,-2 L-9,0Z" fill="white"/>
+    <!-- Beak - long, explorer -->
+    <path d="M-12,-4 L-22,-3 L-12,-1Z" fill="#4F46E5"/>
+    <!-- Eye -->
+    <circle cx="-9" cy="-4" r="1.5" fill="#4F46E5"/>
+    <!-- Tail - angular -->
+    <path d="M8,2 L16,6 L18,12 L10,6Z" fill="#E0E7FF"/>
+    <path d="M8,2 L16,2 L20,6 L12,4Z" fill="#EEF2FF"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#E11D48"/>
+  <!-- Signal bars sorted by amplitude: tall-to-short = priority ranking -->
+  <!-- Baseline -->
+  <line x1="10" y1="62" x2="70" y2="62" stroke="white" stroke-width="1.5" opacity="0.4"/>
+  <!-- Tallest bar (highest priority) -->
+  <rect x="14" y="16" width="10" height="46" rx="3" fill="white" opacity="0.9"/>
+  <!-- Second -->
+  <rect x="28" y="28" width="10" height="34" rx="3" fill="white" opacity="0.7"/>
+  <!-- Third -->
+  <rect x="42" y="38" width="10" height="24" rx="3" fill="white" opacity="0.55"/>
+  <!-- Shortest -->
+  <rect x="56" y="48" width="10" height="14" rx="3" fill="white" opacity="0.4"/>
+</svg>

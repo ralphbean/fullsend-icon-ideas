@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <linearGradient id="signal-prio-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#BE123C"/>
+    </linearGradient>
+  </defs>
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="url(#signal-prio-bg)"/>
+  <!-- Waveform peaks (not bars) sorted tallest-to-shortest = priority ranking -->
+  <!-- Baseline -->
+  <line x1="10" y1="60" x2="70" y2="60" stroke="white" stroke-width="1.5" opacity="0.3"/>
+  <!-- Tallest peak (P1 - highest priority) -->
+  <path d="M 12,60 C 14,60 16,20 19,18 C 22,20 24,60 26,60" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+  <!-- Second peak (P2) -->
+  <path d="M 26,60 C 28,60 30,30 33,28 C 36,30 38,60 40,60" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <!-- Third peak (P3) -->
+  <path d="M 40,60 C 42,60 44,38 47,36 C 50,38 52,60 54,60" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <!-- Fourth peak (P4 - lowest priority) -->
+  <path d="M 54,60 C 56,60 58,48 61,46 C 64,48 66,60 68,60" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+</svg>

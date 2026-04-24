@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#06B6D4"/>
+  <!-- Bold waveform drifting away from baseline, increasing amplitude L-to-R -->
+  <line x1="12" y1="44" x2="68" y2="44" stroke="white" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.4"/>
+  <!-- Drifting signal: starts on baseline, progressively deviates upward -->
+  <path d="M 12,44 C 16,42 20,46 24,40 C 28,34 32,48 36,32 C 40,16 44,52 48,24 C 52,10 56,44 60,18" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bold drift arrow -->
+  <path d="M 56,22 L 62,12 L 64,24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+</svg>

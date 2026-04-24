@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Production Feedback: Octagonal crystal with pulse - engineered -->
+  <circle cx="40" cy="40" r="40" fill="#A3E635"/>
+  <g transform="translate(40, 40)">
+    <!-- Shared structural element: central facet point at origin -->
+    <!-- Octagonal form - 50% of circle diameter -->
+    <polygon points="0,-20 -14,-14 -20,0 -14,14 0,20 14,14 20,0 14,-14" fill="none" stroke="white" stroke-width="2"/>
+    <!-- 4 facets (reduced from 8) with high contrast -->
+    <polygon points="0,-20 -14,-14 -20,0 0,0" fill="white" opacity="0.2"/>
+    <polygon points="0,-20 14,-14 20,0 0,0" fill="white" opacity="0.45"/>
+    <polygon points="-20,0 -14,14 0,20 0,0" fill="white" opacity="0.35"/>
+    <polygon points="20,0 14,14 0,20 0,0" fill="white" opacity="0.15"/>
+    <!-- Central facet point marker -->
+    <polygon points="-3,0 0,-3 3,0 0,3" fill="white" opacity="0.7"/>
+    <!-- Pulse/heartbeat line - bold, visible -->
+    <polyline points="-18,0 -10,0 -6,-8 -2,10 2,-6 6,8 10,0 18,0" fill="none" stroke="white" stroke-width="2.5" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

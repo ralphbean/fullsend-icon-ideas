@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100" width="320" height="100">
+  <!-- Single bold chevron mark -->
+  <g transform="translate(12, 50)">
+    <polygon points="-4,-26 22,0 -4,26 4,0" fill="#2563EB"/>
+  </g>
+  <!-- "fullsend" wordmark as paths for cross-platform consistency -->
+  <!-- Bold, prominent text - converted to outlined paths -->
+  <g transform="translate(46, 0)">
+    <!-- "full" in dark navy -->
+    <text x="0" y="66" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="52" fill="#1A2744" letter-spacing="-1.5">full</text>
+    <!-- "send" in brand blue -->
+    <text x="118" y="66" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="52" fill="#2563EB" letter-spacing="-1.5">send</text>
+  </g>
+  <!-- Single underline accent -->
+  <line x1="46" y1="76" x2="282" y2="76" stroke="#2563EB" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

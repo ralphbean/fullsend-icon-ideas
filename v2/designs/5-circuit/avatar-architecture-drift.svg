@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Architecture Drift: Concentric rings breaking apart / fracturing outward -->
+  <!-- REDESIGNED: fundamentally different from prioritization (no longer lines left-to-right) -->
+  <circle cx="40" cy="40" r="40" fill="#EF4444"/>
+  <g fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Inner ring (intact - original architecture) -->
+    <circle cx="40" cy="40" r="10"/>
+    <!-- Middle ring (cracking apart) -->
+    <path d="M 40,20 A 20,20 0 0,1 58,32"/>
+    <path d="M 60,40 A 20,20 0 0,1 48,58"/>
+    <path d="M 40,62 A 20,20 0 0,1 22,48"/>
+    <path d="M 20,36 A 20,20 0 0,1 36,20"/>
+    <!-- Outer drift fragments (pieces flying out) -->
+    <path d="M 58,16 L 64,12" stroke-width="2"/>
+    <path d="M 66,38 L 70,36" stroke-width="2"/>
+    <path d="M 54,62 L 60,68" stroke-width="2"/>
+    <path d="M 18,54 L 12,58" stroke-width="2"/>
+    <!-- Gap indicators between ring fragments -->
+  </g>
+  <!-- Pads: r=3 junction, r=2 terminal -->
+  <g fill="white">
+    <circle cx="40" cy="20" r="3"/>
+    <circle cx="60" cy="40" r="3"/>
+    <circle cx="40" cy="62" r="3"/>
+    <circle cx="20" cy="36" r="3"/>
+    <circle cx="64" cy="12" r="2"/>
+    <circle cx="70" cy="36" r="2"/>
+    <circle cx="60" cy="68" r="2"/>
+    <circle cx="12" cy="58" r="2"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <linearGradient id="signal-prod-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="url(#signal-prod-bg)"/>
+  <!-- Heartbeat/production pulse: flat baseline with two spike groups -->
+  <path d="M 8,42 L 20,42 L 24,42 L 28,48 L 32,18 L 36,58 L 40,32 L 44,42 L 56,42 L 60,48 L 64,22 L 68,42 L 72,42" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Alert dots on peaks -->
+  <circle cx="32" cy="18" r="3" fill="white" opacity="0.6"/>
+  <circle cx="64" cy="22" r="3" fill="white" opacity="0.6"/>
+</svg>

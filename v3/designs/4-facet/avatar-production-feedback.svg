@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Production Feedback: Octagonal crystal with angular pulse - miter joins -->
+  <circle cx="40" cy="40" r="40" fill="#A3E635"/>
+  <g transform="translate(40, 40)">
+    <!-- Octagonal form - standardized 2.0 outer -->
+    <polygon points="0,-20 -14,-14 -20,0 -14,14 0,20 14,14 20,0 14,-14" fill="none" stroke="white" stroke-width="2"/>
+    <!-- 4 facets with high contrast -->
+    <polygon points="0,-20 -14,-14 -20,0 0,0" fill="white" opacity="0.2"/>
+    <polygon points="0,-20 14,-14 20,0 0,0" fill="white" opacity="0.45"/>
+    <polygon points="-20,0 -14,14 0,20 0,0" fill="white" opacity="0.35"/>
+    <polygon points="20,0 14,14 0,20 0,0" fill="white" opacity="0.15"/>
+    <!-- Amber accent facet -->
+    <polygon points="0,-20 -7,-17 0,-10 7,-17" fill="#FBBF24" opacity="0.6"/>
+    <!-- Central facet point marker - scaled up with stroke -->
+    <polygon points="-4,0 0,-4 4,0 0,4" fill="white" stroke="white" stroke-width="1.5" opacity="0.8"/>
+    <!-- Pulse/heartbeat line - angular miter joins, connected straight segments -->
+    <polyline points="-18,0 -10,0 -6,-8 -2,10 2,-6 6,8 10,0 18,0" fill="none" stroke="white" stroke-width="2" opacity="0.9" stroke-linejoin="miter" stroke-linecap="butt"/>
+  </g>
+</svg>

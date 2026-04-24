@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <circle cx="40" cy="40" r="40" fill="#3B82F6"/>
+  <!-- Prioritization: diamond hierarchy with dramatically varied node sizes -->
+  <!-- Main structure lines - bold -->
+  <g stroke="white" stroke-width="2.5" stroke-opacity="0.9">
+    <!-- Top of diamond to sides -->
+    <line x1="40" y1="8" x2="22" y2="28"/>
+    <line x1="40" y1="8" x2="58" y2="28"/>
+    <!-- Sides to center -->
+    <line x1="22" y1="28" x2="40" y2="40"/>
+    <line x1="58" y1="28" x2="40" y2="40"/>
+    <!-- Top cross bar -->
+    <line x1="22" y1="28" x2="58" y2="28"/>
+  </g>
+  <g stroke="white" stroke-width="2" stroke-opacity="0.75">
+    <!-- Center down -->
+    <line x1="40" y1="40" x2="22" y2="54"/>
+    <line x1="40" y1="40" x2="58" y2="54"/>
+    <line x1="22" y1="54" x2="58" y2="54"/>
+  </g>
+  <g stroke="white" stroke-width="1.5" stroke-opacity="0.55">
+    <!-- Bottom point -->
+    <line x1="22" y1="54" x2="40" y2="70"/>
+    <line x1="58" y1="54" x2="40" y2="70"/>
+  </g>
+  <!-- Directional arrow on top connection -->
+  <g stroke="white" stroke-width="2" stroke-opacity="0.7">
+    <line x1="40" y1="8" x2="36" y2="14"/>
+    <line x1="40" y1="8" x2="44" y2="14"/>
+  </g>
+  <g fill="white">
+    <!-- Top priority - HUGE -->
+    <circle cx="40" cy="8" r="6"/>
+    <!-- Second tier - large -->
+    <circle cx="22" cy="28" r="4.5"/>
+    <circle cx="58" cy="28" r="4.5"/>
+    <!-- Middle - medium -->
+    <circle cx="40" cy="40" r="3.5"/>
+    <!-- Lower tier - smaller -->
+    <circle cx="22" cy="54" r="2.5"/>
+    <circle cx="58" cy="54" r="2.5"/>
+    <!-- Bottom - tiny -->
+    <circle cx="40" cy="70" r="2"/>
+  </g>
+</svg>

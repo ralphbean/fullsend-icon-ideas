@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Production Feedback: Pulse line with dispatch arrow (fixed overlapping polygons) -->
+  <circle cx="40" cy="40" r="38" fill="#F59E0B"/>
+  <g transform="translate(40, 40)" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Heartbeat/pulse line (simplified) -->
+    <polyline points="-24,4 -14,4 -8,-10 0,12 6,-6 12,4"/>
+    <!-- Dispatch arrow continuing from pulse -->
+    <polygon points="12,4 24,0 24,8" fill="white" stroke="none"/>
+    <line x1="12" y1="4" x2="22" y2="4" stroke-width="3"/>
+    <!-- Feedback return arc (simplified, full opacity) -->
+    <path d="M22,12 C22,22 -18,22 -22,12" stroke-width="2.5"/>
+    <polygon points="-22,12 -18,18 -26,16" fill="white" stroke="none"/>
+  </g>
+</svg>

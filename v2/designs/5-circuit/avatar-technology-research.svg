@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Technology Research: Antenna/receiver pattern -->
+  <circle cx="40" cy="40" r="40" fill="#EC4899"/>
+  <g fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Antenna mast -->
+    <path d="M 40,65 L 40,32"/>
+    <!-- Antenna crossbar -->
+    <path d="M 28,32 L 52,32"/>
+    <!-- Antenna tips angled up -->
+    <path d="M 28,32 L 22,20"/>
+    <path d="M 52,32 L 58,20"/>
+    <!-- Signal waves -->
+    <path d="M 32,18 Q 40,10 48,18" stroke-width="2"/>
+    <path d="M 26,14 Q 40,4 54,14" stroke-width="1.5" opacity="0.7"/>
+    <!-- Base/ground trace -->
+    <path d="M 28,65 L 52,65"/>
+  </g>
+  <!-- Pads: r=3 junction, r=2 terminal -->
+  <g fill="white">
+    <circle cx="22" cy="20" r="2"/>
+    <circle cx="58" cy="20" r="2"/>
+    <circle cx="40" cy="65" r="3"/>
+    <circle cx="28" cy="65" r="2"/>
+    <circle cx="52" cy="65" r="2"/>
+    <circle cx="40" cy="32" r="3"/>
+  </g>
+</svg>

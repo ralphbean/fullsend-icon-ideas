@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Architecture Drift: Dispatch mark with drift line diverging -->
+  <!-- Color changed from #6D28D9 to #475569 (dark blue-gray) to differentiate from upstreaming -->
+  <circle cx="40" cy="40" r="38" fill="#475569"/>
+  <g transform="translate(40, 40)" fill="white" stroke="none">
+    <!-- Canonical dispatch mark -->
+    <polygon points="-16,-14 0,-4 -16,6"/>
+    <!-- Straight path (intended direction) -->
+    <rect x="2" y="-4" width="20" height="6" rx="2"/>
+    <!-- Drift line diverging upward -->
+    <path d="M10,-6 L10,-10 L22,-20 L26,-16 L16,-8 L16,-6Z" fill="white"/>
+  </g>
+</svg>

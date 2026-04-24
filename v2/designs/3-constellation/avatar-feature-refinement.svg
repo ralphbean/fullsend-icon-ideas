@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <circle cx="40" cy="40" r="40" fill="#22C55E"/>
+  <!-- Feature Refinement: spiral converging inward, outer nodes large, inner nodes tiny -->
+  <!-- Outer spiral - bold -->
+  <g stroke="white" stroke-width="2.5" stroke-opacity="0.9">
+    <line x1="40" y1="8" x2="60" y2="18"/>
+    <line x1="60" y1="18" x2="68" y2="38"/>
+    <line x1="68" y1="38" x2="58" y2="56"/>
+    <line x1="58" y1="56" x2="40" y2="64"/>
+    <line x1="40" y1="64" x2="22" y2="56"/>
+    <line x1="22" y1="56" x2="14" y2="38"/>
+  </g>
+  <!-- Inner spiral - medium -->
+  <g stroke="white" stroke-width="2" stroke-opacity="0.7">
+    <line x1="14" y1="38" x2="26" y2="26"/>
+    <line x1="26" y1="26" x2="42" y2="24"/>
+    <line x1="42" y1="24" x2="52" y2="32"/>
+    <line x1="52" y1="32" x2="50" y2="44"/>
+  </g>
+  <!-- Innermost - thin -->
+  <g stroke="white" stroke-width="1.2" stroke-opacity="0.5">
+    <line x1="50" y1="44" x2="42" y2="48"/>
+    <line x1="42" y1="48" x2="36" y2="42"/>
+    <line x1="36" y1="42" x2="40" y2="36"/>
+  </g>
+  <g fill="white">
+    <!-- Outer nodes - large and bold -->
+    <circle cx="40" cy="8" r="5"/>
+    <circle cx="60" cy="18" r="4.5"/>
+    <circle cx="68" cy="38" r="4"/>
+    <circle cx="58" cy="56" r="3.5"/>
+    <circle cx="40" cy="64" r="3.5"/>
+    <circle cx="22" cy="56" r="3"/>
+    <circle cx="14" cy="38" r="3"/>
+    <!-- Mid spiral - medium -->
+    <circle cx="26" cy="26" r="2.5"/>
+    <circle cx="42" cy="24" r="2.5"/>
+    <circle cx="52" cy="32" r="2"/>
+    <circle cx="50" cy="44" r="2"/>
+    <!-- Inner - tiny refined point -->
+    <circle cx="42" cy="48" r="1.5"/>
+    <circle cx="36" cy="42" r="1.5"/>
+    <!-- Center - focal dot -->
+    <circle cx="40" cy="36" r="3.5"/>
+  </g>
+</svg>

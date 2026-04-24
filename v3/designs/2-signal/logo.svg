@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100" width="320" height="100">
+  <defs>
+    <linearGradient id="signal-waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <!-- Wordmark as outlined paths (no system fonts) -->
+  <!-- "f" -->
+  <path d="M 42,28 C 42,22 45,18 52,18 L 55,18 L 55,22 L 52,22 C 49,22 48,24 48,28 L 48,32 L 55,32 L 55,36 L 48,36 L 48,58 L 42,58 L 42,36 L 38,36 L 38,32 L 42,32 Z" fill="#1a1a2e"/>
+  <!-- "u" -->
+  <path d="M 58,32 L 64,32 L 64,48 C 64,52 66,54 70,54 C 74,54 76,52 76,48 L 76,32 L 82,32 L 82,50 C 82,56 77,60 70,60 C 63,60 58,56 58,50 Z" fill="#1a1a2e"/>
+  <!-- "l" -->
+  <path d="M 86,18 L 92,18 L 92,58 L 86,58 Z" fill="#1a1a2e"/>
+  <!-- "l" -->
+  <path d="M 96,18 L 102,18 L 102,58 L 96,58 Z" fill="#1a1a2e"/>
+  <!-- "s" -->
+  <path d="M 108,32 L 108,36 C 112,33 116,32 120,32 C 126,32 130,34 130,38 C 130,42 127,44 120,45 C 114,46 112,47 112,50 C 112,53 114,54 120,54 C 124,54 127,53 130,52 L 130,56 C 127,58 123,60 118,60 C 111,60 106,57 106,52 C 106,47 110,44 118,43 C 124,42 126,41 126,38 C 126,36 124,36 120,36 C 116,36 112,37 108,39 Z" fill="#1a1a2e"/>
+  <!-- "e" -->
+  <path d="M 136,46 C 136,38 141,32 150,32 C 158,32 162,37 162,44 L 162,47 L 142,47 C 143,52 146,54 152,54 C 156,54 159,53 162,51 L 162,56 C 159,58 155,60 150,60 C 141,60 136,54 136,46 Z M 142,43 L 156,43 C 156,38 154,36 150,36 C 146,36 143,38 142,43 Z" fill="#1a1a2e"/>
+  <!-- "n" -->
+  <path d="M 168,32 L 174,32 L 174,36 C 177,33 180,32 184,32 C 191,32 194,36 194,42 L 194,58 L 188,58 L 188,44 C 188,39 186,36 182,36 C 178,36 174,39 174,44 L 174,58 L 168,58 Z" fill="#1a1a2e"/>
+  <!-- "d" -->
+  <path d="M 200,46 C 200,38 205,32 213,32 C 216,32 219,33 222,35 L 222,18 L 228,18 L 228,58 L 222,58 L 222,55 C 219,58 216,60 213,60 C 205,60 200,54 200,46 Z M 206,46 C 206,52 209,54 214,54 C 218,54 222,52 222,46 C 222,40 218,36 214,36 C 209,36 206,40 206,46 Z" fill="#1a1a2e"/>
+  <!-- Waveform beneath text: same shape as icon, horizontally scaled, kept below y=65 -->
+  <path d="M 30,80 C 42,80 48,77 54,74 C 60,71 66,83 72,80 C 78,77 86,72 98,68 C 110,64 118,88 130,80 C 142,72 150,66 166,65 C 182,64 190,90 206,80 C 222,70 230,66 244,65 C 258,64 264,80 280,80" fill="none" stroke="url(#signal-waveGrad)" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Burst accent at end of waveform -->
+  <line x1="272" y1="68" x2="284" y2="62" stroke="#10B981" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <line x1="276" y1="74" x2="290" y2="70" stroke="#10B981" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <line x1="272" y1="84" x2="284" y2="90" stroke="#10B981" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+</svg>

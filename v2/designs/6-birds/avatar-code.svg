@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#F43F5E"/>
+  <!-- Falcon in steep power dive - full send energy, angular wings -->
+  <g transform="translate(40, 36) rotate(40)">
+    <!-- Body - streamlined, narrow -->
+    <ellipse cx="0" cy="0" rx="4.5" ry="10" fill="#FFF1F2"/>
+    <!-- Left wing - angular, swept back hard -->
+    <path d="M-3,-4 Q-18,-2 -24,6 Q-14,2 -4,0Z" fill="white"/>
+    <!-- Right wing - angular, swept back -->
+    <path d="M3,-4 Q18,-2 24,6 Q14,2 4,0Z" fill="white"/>
+    <!-- Wing spars for structure -->
+    <path d="M-4,-1 Q-14,0 -20,4" stroke="#F43F5E" stroke-width="0.7" fill="none" opacity="0.25"/>
+    <path d="M4,-1 Q14,0 20,4" stroke="#F43F5E" stroke-width="0.7" fill="none" opacity="0.25"/>
+    <!-- Head -->
+    <circle cx="0" cy="-11" r="4.5" fill="white"/>
+    <!-- Beak - pointed, sharp for speed -->
+    <path d="M-1.5,-13 L0,-19 L1.5,-13Z" fill="#F43F5E"/>
+    <!-- Eye -->
+    <circle cx="-1.5" cy="-12" r="1" fill="#F43F5E"/>
+    <circle cx="1.5" cy="-12" r="1" fill="#F43F5E"/>
+    <!-- Speed chevrons on body -->
+    <path d="M-2,2 L0,0 L2,2" stroke="#F43F5E" stroke-width="0.6" fill="none" opacity="0.2"/>
+    <path d="M-2,4 L0,2 L2,4" stroke="#F43F5E" stroke-width="0.6" fill="none" opacity="0.2"/>
+    <!-- Tail feathers - angular, split -->
+    <path d="M-3,9 L-6,17 L-1,13Z" fill="#FFE4E6"/>
+    <path d="M3,9 L6,17 L1,13Z" fill="#FFE4E6"/>
+    <path d="M-1,10 L0,15 L1,10Z" fill="white"/>
+  </g>
+</svg>

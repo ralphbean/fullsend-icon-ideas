@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>Feature refinement avatar - bird in precise banking turn</title>
+  <circle cx="40" cy="40" r="40" fill="#10B981"/>
+  <!-- Bird banking precisely - angular, with bold curved tail streamers -->
+  <g transform="translate(40, 38) rotate(-10)">
+    <!-- Body - angular wedge -->
+    <path d="M-5,7 L0,-5 L5,7 L0,5Z" fill="#ECFDF5"/>
+    <!-- Left wing - extended, sharp -->
+    <path d="M-4,-2 L-18,-16 L-28,-6 L-5,2Z" fill="white"/>
+    <!-- Right wing - tucked for turn -->
+    <path d="M5,0 L16,-12 L22,-2 L6,3Z" fill="white"/>
+    <!-- Wing spars - bold -->
+    <path d="M-5,1 L-22,-8" stroke="#059669" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <path d="M6,1 L18,-6" stroke="#059669" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <!-- Head - angular -->
+    <path d="M-6,-6 L-2,-10 L2,-6 L-2,-3Z" fill="white"/>
+    <!-- Swept-back crest - LARGE, 10 units -->
+    <path d="M-4,-9 Q-1,-18 3,-10" fill="#D1FAE5" stroke="#059669" stroke-width="1.2"/>
+    <!-- Beak - sharp, precise -->
+    <path d="M-6,-7 L-14,-5 L-5,-4Z" fill="#059669"/>
+    <!-- Eye -->
+    <circle cx="-3" cy="-8" r="1.5" fill="#059669"/>
+    <!-- Long curved tail streamers - BOLD, 14+ units, distinctive -->
+    <path d="M3,7 Q10,16 16,22" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M2,7 Q8,18 12,26" stroke="#D1FAE5" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- Tail base -->
+    <path d="M-2,7 L2,12 L5,7Z" fill="#ECFDF5"/>
+  </g>
+</svg>

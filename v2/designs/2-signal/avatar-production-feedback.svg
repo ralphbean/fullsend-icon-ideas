@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#EF4444"/>
+  <!-- Bold heartbeat / production pulse: flat, then strong spike, flat -->
+  <path d="M 8,42 L 20,42 L 24,42 L 28,48 L 32,18 L 36,58 L 40,32 L 44,42 L 56,42 L 60,42 L 64,48 L 68,22 L 72,42" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Alert dot on peak -->
+  <circle cx="32" cy="18" r="3" fill="white" opacity="0.6"/>
+  <circle cx="68" cy="22" r="3" fill="white" opacity="0.6"/>
+</svg>

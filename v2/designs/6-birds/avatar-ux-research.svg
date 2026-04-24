@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#EC4899"/>
+  <!-- Swift in rapid flight - dynamic, purposeful movement, distinctive crescent wings -->
+  <g transform="translate(40, 38) rotate(-8)">
+    <!-- Body - compact, aerodynamic -->
+    <ellipse cx="0" cy="0" rx="5" ry="7" fill="#FDF2F8" transform="rotate(5)"/>
+    <!-- Left wing - long curved crescent shape (distinctive swift silhouette) -->
+    <path d="M-4,-3 Q-18,-14 -26,-6 Q-16,0 -5,1Z" fill="white"/>
+    <!-- Right wing - crescent -->
+    <path d="M4,-3 Q18,-14 26,-6 Q16,0 5,1Z" fill="white"/>
+    <!-- Wing inner lines for crescent definition -->
+    <path d="M-5,0 Q-14,-8 -22,-5" stroke="#EC4899" stroke-width="0.7" fill="none" opacity="0.2"/>
+    <path d="M5,0 Q14,-8 22,-5" stroke="#EC4899" stroke-width="0.7" fill="none" opacity="0.2"/>
+    <!-- Head -->
+    <circle cx="-1" cy="-8" r="4.5" fill="white"/>
+    <!-- Rounded crest - soft but present -->
+    <path d="M-3,-12 Q-1,-14.5 1,-12" fill="#FCE7F3" stroke="#EC4899" stroke-width="0.3" opacity="0.5"/>
+    <!-- Beak - short, pointed forward -->
+    <path d="M-4,-9 L-9,-7.5 L-3.5,-6.5Z" fill="#EC4899"/>
+    <!-- Eye - observant -->
+    <circle cx="-2.5" cy="-9.5" r="1.1" fill="#EC4899"/>
+    <!-- Forked tail - swift characteristic -->
+    <path d="M-2,6 L-5,14 L0,10Z" fill="white"/>
+    <path d="M2,6 L5,14 L0,10Z" fill="#FCE7F3"/>
+    <!-- Motion lines behind -->
+    <path d="M8,4 Q14,6 18,5" stroke="white" stroke-width="1" fill="none" opacity="0.4" stroke-linecap="round"/>
+    <path d="M7,7 Q12,9 16,8" stroke="white" stroke-width="0.8" fill="none" opacity="0.3" stroke-linecap="round"/>
+  </g>
+</svg>

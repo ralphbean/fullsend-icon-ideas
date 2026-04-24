@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#10B981"/>
+  <!-- Bird in precise banking turn - controlled agility, distinctive long curved tail -->
+  <g transform="translate(40, 38) rotate(-10)">
+    <!-- Body - sleek, aerodynamic -->
+    <ellipse cx="0" cy="0" rx="5.5" ry="8" fill="#ECFDF5" transform="rotate(5)"/>
+    <!-- Left wing - extended, mid-stroke -->
+    <path d="M-4,-3 Q-16,-14 -24,-8 Q-14,-2 -5,0Z" fill="white"/>
+    <!-- Right wing - tucked slightly for turning -->
+    <path d="M5,-1 Q14,-10 20,-4 Q12,0 6,1Z" fill="white"/>
+    <!-- Wing detail lines -->
+    <path d="M-5,0 Q-12,-8 -20,-6" stroke="#10B981" stroke-width="0.7" fill="none" opacity="0.25"/>
+    <path d="M6,0 Q10,-6 16,-3" stroke="#10B981" stroke-width="0.7" fill="none" opacity="0.25"/>
+    <!-- Head -->
+    <circle cx="-3" cy="-8" r="4.5" fill="white"/>
+    <!-- Sleek swept-back crest - distinctive for refinement -->
+    <path d="M-5,-12 Q-3,-15 1,-12" fill="#D1FAE5" stroke="#10B981" stroke-width="0.4" opacity="0.5"/>
+    <!-- Beak - sharp, precise -->
+    <path d="M-6,-9 L-12,-7 L-6,-6Z" fill="#10B981"/>
+    <!-- Eye -->
+    <circle cx="-5" cy="-9.5" r="1.1" fill="#10B981"/>
+    <!-- Long curved tail streamers - distinctive marker -->
+    <path d="M3,7 Q8,14 14,18" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M2,7 Q6,16 10,22" stroke="#D1FAE5" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <!-- Tail base -->
+    <path d="M-1,7 L2,12 L4,7Z" fill="#ECFDF5"/>
+  </g>
+</svg>

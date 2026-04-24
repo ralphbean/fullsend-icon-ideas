@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Prioritization: Stacked bars with canonical dispatch mark -->
+  <circle cx="40" cy="40" r="38" fill="#059669"/>
+  <g transform="translate(40, 40)" fill="white" stroke="none">
+    <!-- Three priority bars -->
+    <rect x="-20" y="-18" width="22" height="8" rx="2"/>
+    <rect x="-20" y="-6" width="16" height="8" rx="2"/>
+    <rect x="-20" y="6" width="10" height="8" rx="2"/>
+    <!-- Canonical dispatch mark (dispatching top priority) -->
+    <polygon points="8,-18 22,-14 8,-10"/>
+  </g>
+</svg>

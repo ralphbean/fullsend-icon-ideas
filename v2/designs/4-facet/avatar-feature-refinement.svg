@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Feature Refinement: Rough-to-cut crystal - engineered transition -->
+  <circle cx="40" cy="40" r="40" fill="#FB923C"/>
+  <g transform="translate(40, 40)">
+    <!-- Shared structural element: central facet point at origin -->
+    <!-- Rough/uncut left side - jagged -->
+    <polygon points="-6,-20 -16,-14 -20,-2 -18,10 -14,18 -6,20 0,18 0,-18" fill="white" opacity="0.15" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <!-- Cut/refined right side - clean geometric facets -->
+    <polygon points="0,-18 8,-20 18,-10 0,0" fill="white" opacity="0.5" stroke="white" stroke-width="1.5"/>
+    <polygon points="18,-10 20,4 0,0" fill="white" opacity="0.35" stroke="white" stroke-width="1.5"/>
+    <polygon points="20,4 14,18 0,8 0,0" fill="white" opacity="0.2" stroke="white" stroke-width="1.5"/>
+    <polygon points="14,18 6,20 0,18 0,8" fill="white" opacity="0.45" stroke="white" stroke-width="1.5"/>
+
+    <!-- Central facet point marker -->
+    <polygon points="-3,0 0,-3 3,0 0,3" fill="white" opacity="0.7"/>
+
+    <!-- Cut boundary line -->
+    <line x1="0" y1="-20" x2="0" y2="20" stroke="white" stroke-width="2" opacity="0.8" stroke-dasharray="4,2"/>
+  </g>
+</svg>

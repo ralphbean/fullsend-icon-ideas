@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>Production feedback avatar - bird calling powerfully mid-flight</title>
+  <circle cx="40" cy="40" r="40" fill="#EF4444"/>
+  <!-- Bird calling mid-flight - angular, puffed chest, open beak -->
+  <g transform="translate(40, 40) rotate(-12)">
+    <!-- Body - angular wedge, chest puffed -->
+    <path d="M-6,8 L-1,-5 L5,8 L0,5Z" fill="#FEF2F2"/>
+    <!-- Puffed throat/chest - angular, distinctive marker -->
+    <path d="M-5,-2 L-1,-6 L3,-2 L-1,0Z" fill="white" opacity="0.7"/>
+    <!-- Left wing - angular, spread -->
+    <path d="M-5,-1 L-18,-14 L-26,-4 L-6,4Z" fill="white"/>
+    <!-- Right wing - angular, spread -->
+    <path d="M5,0 L18,-12 L26,-2 L6,4Z" fill="white"/>
+    <!-- Wing spars - bold -->
+    <path d="M-6,2 L-20,-6" stroke="#DC2626" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <path d="M6,2 L20,-6" stroke="#DC2626" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <!-- Head - angular, tilted up for calling -->
+    <path d="M-2,-7 L2,-11 L5,-7 L1,-4Z" fill="white"/>
+    <!-- Beak - wide open, calling -->
+    <path d="M5,-8 L14,-12 L5,-6Z" fill="#DC2626"/>
+    <path d="M5,-5.5 L14,-2 L5,-4Z" fill="#DC2626"/>
+    <!-- Eye -->
+    <circle cx="2" cy="-9" r="1.5" fill="#DC2626"/>
+    <!-- Tail - angular fan -->
+    <path d="M-4,8 L-7,18 L0,14 L7,18 L4,8Z" fill="#FEE2E2"/>
+  </g>
+  <!-- Sound waves - BOLD, visible at 32px -->
+  <path d="M56,22 Q64,18 64,32" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M60,18 Q70,12 70,36" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <path d="M64,14 Q76,6 76,40" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.5"/>
+</svg>

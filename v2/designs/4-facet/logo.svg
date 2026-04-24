@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100" width="320" height="100">
+  <defs>
+    <linearGradient id="facet-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+  <!-- Engineered crystal logomark - deliberate left-dark/right-light split -->
+  <g transform="translate(50, 50)">
+    <!-- Left face - dark teal -->
+    <polygon points="0,-30 -18,-8 -12,26 0,4" fill="#0D9488" opacity="1"/>
+    <!-- Left lower - medium teal -->
+    <polygon points="-18,-8 -22,14 -12,26 0,4" fill="#0D9488" opacity="0.65"/>
+    <!-- Right face - amber light -->
+    <polygon points="0,-30 18,-8 12,26 0,4" fill="#FBBF24" opacity="0.85"/>
+    <!-- Right lower - amber medium -->
+    <polygon points="18,-8 22,14 12,26 0,4" fill="#FBBF24" opacity="0.55"/>
+    <!-- Bottom facet -->
+    <polygon points="-12,26 12,26 0,4" fill="#0D9488" opacity="0.4"/>
+    <!-- Outer edge -->
+    <polygon points="0,-30 -18,-8 -22,14 -12,26 12,26 22,14 18,-8" fill="none" stroke="#374151" stroke-width="1.8"/>
+    <!-- Primary structural edge -->
+    <line x1="0" y1="-30" x2="0" y2="4" stroke="#ffffff" stroke-width="1.5" opacity="0.7"/>
+  </g>
+  <!-- Text as paths for robustness -->
+  <g fill="#374151">
+    <!-- f -->
+    <path d="M92,42 L92,62 L88,62 L88,45 L85,45 L85,42 L88,42 L88,38 Q88,32 94,32 L96,32 L96,35 L94,35 Q92,35 92,38 Z"/>
+    <!-- u -->
+    <path d="M99,42 L99,56 Q99,59 102,59 Q105,59 105,56 L105,42 L109,42 L109,56 Q109,62 102,62 Q95,62 95,56 L95,42 Z"/>
+    <!-- l -->
+    <path d="M113,32 L113,62 L117,62 L117,32 Z"/>
+    <!-- l -->
+    <path d="M121,32 L121,62 L125,62 L125,32 Z"/>
+    <!-- s -->
+    <path d="M129,45 Q129,42 134,42 Q139,42 139,45 Q139,48 134,49 Q129,50 129,53 L129,55 Q129,58 129,59 Q129,62 134,62 Q139,62 139,59 L139,57 L135,57 L135,59 Q135,59 134,59 Q133,59 133,57 Q133,54 138,53 Q139,52 139,49 L139,48 Q139,45 139,44 L139,45 Q139,42 134,42 Q129,42 129,45 Z"/>
+    <!-- e -->
+    <path d="M143,50 Q143,42 149,42 Q155,42 155,50 L155,52 L147,52 L147,56 Q147,59 149,59 Q151,59 151,56 L155,56 Q155,62 149,62 Q143,62 143,56 Z M147,49 L151,49 L151,48 Q151,45 149,45 Q147,45 147,48 Z"/>
+    <!-- n -->
+    <path d="M159,42 L159,62 L163,62 L163,48 Q163,45 166,45 Q169,45 169,48 L169,62 L173,62 L173,46 Q173,42 166,42 Q163,42 162,43 L159,42 Z"/>
+    <!-- d -->
+    <path d="M177,48 Q177,42 183,42 Q185,42 187,43 L187,32 L191,32 L191,62 L187,62 L187,60 Q185,62 183,62 Q177,62 177,56 Z M181,48 L181,56 Q181,59 183,59 Q185,59 187,57 L187,47 Q185,45 183,45 Q181,45 181,48 Z"/>
+  </g>
+</svg>

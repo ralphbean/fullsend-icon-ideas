@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Background - circle to unify with avatars -->
+  <circle cx="50" cy="50" r="48" fill="#1E293B"/>
+  <!-- Stylized bird in dynamic flight - wings swept back, two-tone -->
+  <g transform="translate(50, 48)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="8" ry="4" fill="#0EA5E9" transform="rotate(-15)"/>
+    <!-- Left wing - swept back, darker tone -->
+    <path d="M-4,-2 Q-14,-18 -28,-14 Q-16,-8 -6,-1Z" fill="#0284C7"/>
+    <!-- Right wing - swept back, darker tone -->
+    <path d="M-4,-2 Q6,-20 22,-18 Q10,-10 -2,-1Z" fill="#0284C7"/>
+    <!-- Wing highlight strokes for definition -->
+    <path d="M-6,-1 Q-14,-14 -24,-12" stroke="#38BDF8" stroke-width="1" fill="none" opacity="0.6"/>
+    <path d="M-2,-1 Q4,-16 18,-16" stroke="#38BDF8" stroke-width="1" fill="none" opacity="0.6"/>
+    <!-- Tail -->
+    <path d="M6,2 Q14,6 18,12 Q12,8 8,4Z" fill="#0284C7"/>
+    <!-- Head -->
+    <circle cx="-10" cy="-2" r="4.5" fill="#0EA5E9"/>
+    <!-- Head outline for separation -->
+    <circle cx="-10" cy="-2" r="4.5" stroke="#38BDF8" stroke-width="0.6" fill="none" opacity="0.4"/>
+    <!-- Beak -->
+    <path d="M-14,-3 L-20,-4 L-14,-1Z" fill="#38BDF8"/>
+    <!-- Eye -->
+    <circle cx="-11" cy="-3" r="1.2" fill="#1E293B"/>
+  </g>
+</svg>

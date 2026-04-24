@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Technology Research: Telescope/lens with canonical dispatch mark -->
+  <circle cx="40" cy="40" r="38" fill="#EC4899"/>
+  <g transform="translate(40, 40)" fill="white" stroke="none">
+    <!-- Lens/scope circle -->
+    <circle cx="8" cy="-8" r="14" fill="none" stroke="white" stroke-width="3.5"/>
+    <!-- Canonical dispatch mark inside lens -->
+    <polygon points="2,-14 14,-8 2,-2"/>
+    <!-- Discovery sparkle (large enough for 16px) -->
+    <rect x="18" y="-28" width="4" height="12" rx="2"/>
+    <rect x="14" y="-24" width="12" height="4" rx="2"/>
+  </g>
+</svg>

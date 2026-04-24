@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#F97316"/>
+  <!-- Noisy input wave on the left -->
+  <path d="M 10,40 C 12,32 14,48 16,36 C 18,24 20,52 22,34 C 24,20 26,54 28,40" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <!-- Bold filter gate (two vertical bars with horizontal lines) -->
+  <rect x="31" y="24" width="5" height="32" rx="2" fill="white" opacity="0.4"/>
+  <rect x="44" y="24" width="5" height="32" rx="2" fill="white" opacity="0.4"/>
+  <line x1="36" y1="34" x2="44" y2="34" stroke="white" stroke-width="2" opacity="0.6"/>
+  <line x1="36" y1="40" x2="44" y2="40" stroke="white" stroke-width="2" opacity="0.6"/>
+  <line x1="36" y1="46" x2="44" y2="46" stroke="white" stroke-width="2" opacity="0.6"/>
+  <!-- Clean output wave: smooth, increasing amplitude -->
+  <path d="M 52,40 C 55,34 58,46 62,30 C 66,18 68,40 70,40" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+</svg>

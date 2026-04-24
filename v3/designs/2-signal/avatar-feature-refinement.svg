@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <linearGradient id="signal-refine-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="url(#signal-refine-bg)"/>
+  <!-- Rough/noisy input waveform (left side) -->
+  <path d="M 8,40 L 12,30 L 15,48 L 18,26 L 21,50 L 24,32 L 27,44 L 30,40" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <!-- Funnel/convergence chevron -->
+  <path d="M 30,24 L 38,40 L 30,56" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+  <!-- Clean output: derived from icon waveform (3 peaks, increasing amplitude) -->
+  <path d="M 40,40 C 43,36 46,44 49,34 C 52,24 55,50 58,40 C 61,30 64,20 67,28 C 69,33 71,40 72,40" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+</svg>

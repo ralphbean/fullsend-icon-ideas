@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Triage: Arrow dispatching into funnel -->
+  <circle cx="40" cy="40" r="38" fill="#2563EB"/>
+  <g transform="translate(40, 40)" fill="white" stroke="none">
+    <!-- Bold dispatch arrow pointing down -->
+    <polygon points="-5,-24 5,-24 5,-8 10,-8 0,4 -10,-8 -5,-8"/>
+    <!-- Simplified funnel -->
+    <path d="M-14,6 L14,6 L4,18 L-4,18 Z" fill="white"/>
+    <!-- Funnel output line -->
+    <rect x="-2" y="18" width="4" height="6" rx="1" fill="white"/>
+  </g>
+</svg>

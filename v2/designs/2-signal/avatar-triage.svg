@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#10B981"/>
+  <!-- Signal splitting into three channels: one input, three outputs -->
+  <!-- Incoming signal wave (increasing amplitude) -->
+  <path d="M 10,40 C 14,36 16,44 18,34 C 20,24 22,52 24,40 C 26,32 28,48 30,40" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <!-- Split point (bold) -->
+  <circle cx="34" cy="40" r="3" fill="white"/>
+  <!-- Upper channel -->
+  <path d="M 34,40 C 40,32 46,20 56,18" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Middle channel -->
+  <path d="M 34,40 C 44,40 54,40 68,40" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Lower channel -->
+  <path d="M 34,40 C 40,48 46,60 56,62" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- End dots -->
+  <circle cx="56" cy="18" r="3" fill="white" opacity="0.8"/>
+  <circle cx="68" cy="40" r="3" fill="white" opacity="0.8"/>
+  <circle cx="56" cy="62" r="3" fill="white" opacity="0.8"/>
+</svg>

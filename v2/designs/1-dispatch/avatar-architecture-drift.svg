@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Architecture Drift: Compass with diverging arrow (simplified to 3 elements) -->
+  <!-- Changed from #7C3AED to #6D28D9 to differentiate from upstreaming -->
+  <circle cx="40" cy="40" r="38" fill="#6D28D9"/>
+  <g transform="translate(40, 40)" fill="white" stroke="none">
+    <!-- Compass circle (ring only) -->
+    <circle cx="0" cy="0" r="16" fill="none" stroke="white" stroke-width="3"/>
+    <!-- Compass needle / forward arrow -->
+    <polygon points="0,-14 5,2 0,-2 -5,2"/>
+    <!-- Drift arrow diverging from main path -->
+    <polygon points="12,-10 20,-18 18,-10" fill="white"/>
+  </g>
+</svg>

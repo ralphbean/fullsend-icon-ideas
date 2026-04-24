@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#EF4444"/>
+  <!-- Bird calling powerfully mid-flight - not perched, dynamic pose, distinctive puffed throat -->
+  <g transform="translate(34, 38) rotate(-12)">
+    <!-- Body - airborne, chest puffed for calling -->
+    <ellipse cx="0" cy="2" rx="6.5" ry="9" fill="#FEF2F2"/>
+    <!-- Puffed throat/chest - distinctive marker -->
+    <ellipse cx="-2" cy="-2" rx="5" ry="4" fill="white" opacity="0.6"/>
+    <!-- Left wing - spread, mid-flight -->
+    <path d="M-5,-2 Q-16,-12 -22,-6 Q-14,0 -6,2Z" fill="white"/>
+    <!-- Right wing - spread -->
+    <path d="M5,-1 Q16,-10 22,-4 Q14,0 6,2Z" fill="white"/>
+    <!-- Wing lines -->
+    <path d="M-6,1 Q-12,-6 -18,-4" stroke="#EF4444" stroke-width="0.7" fill="none" opacity="0.25"/>
+    <path d="M6,1 Q12,-6 18,-3" stroke="#EF4444" stroke-width="0.7" fill="none" opacity="0.25"/>
+    <!-- Head - tilted up for projecting call -->
+    <circle cx="1" cy="-9" r="5" fill="white"/>
+    <!-- Beak - wide open, calling -->
+    <path d="M5,-10 L12,-13 L5,-8Z" fill="#EF4444"/>
+    <path d="M5,-7.5 L12,-5 L5,-6.5Z" fill="#EF4444"/>
+    <!-- Eye - intense -->
+    <circle cx="2.5" cy="-10.5" r="1.2" fill="#EF4444"/>
+    <!-- Tail - fanned in flight -->
+    <path d="M-3,10 L-6,17 L0,14 L6,17 L3,10Z" fill="#FEE2E2"/>
+  </g>
+  <!-- Sound waves - BOLDER: larger arcs, thicker strokes -->
+  <path d="M56,24 Q62,20 62,30" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M60,20 Q69,14 69,34" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.55"/>
+  <path d="M64,17 Q75,9 75,37" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.4"/>
+</svg>

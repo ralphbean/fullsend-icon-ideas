@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Upstreaming: Crystal obelisk/arrow - teal accent, standardized strokes -->
+  <circle cx="40" cy="40" r="40" fill="#38BDF8"/>
+  <g transform="translate(40, 40)">
+    <!-- Arrow point - standardized 2.0 outer -->
+    <polygon points="0,-24 -12,-6 0,-2 12,-6" fill="white" opacity="0.5" stroke="white" stroke-width="2"/>
+    <!-- Left face of shaft - standardized 2.0 -->
+    <polygon points="-12,-6 -10,22 0,20 0,-2" fill="white" opacity="0.2" stroke="white" stroke-width="2"/>
+    <!-- Right face of shaft - standardized 2.0 -->
+    <polygon points="12,-6 10,22 0,20 0,-2" fill="white" opacity="0.4" stroke="white" stroke-width="2"/>
+    <!-- Arrow tip facets -->
+    <polygon points="0,-24 -12,-6 0,-2" fill="white" opacity="0.25"/>
+    <polygon points="0,-24 12,-6 0,-2" fill="white" opacity="0.5"/>
+    <!-- Teal accent facet at arrow tip -->
+    <polygon points="0,-24 -5,-14 0,-8 5,-14" fill="#0D9488" opacity="0.6"/>
+    <!-- Central facet point marker - scaled up with stroke -->
+    <polygon points="-4,0 0,-4 4,0 0,4" fill="white" stroke="white" stroke-width="1.5" opacity="0.8"/>
+    <!-- Structural center line - standardized 1.5 -->
+    <line x1="0" y1="-24" x2="0" y2="20" stroke="white" stroke-width="1.5" opacity="0.65"/>
+    <!-- Base - standardized 2.0 -->
+    <line x1="-10" y1="22" x2="10" y2="22" stroke="white" stroke-width="2"/>
+  </g>
+</svg>

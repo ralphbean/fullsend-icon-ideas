@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Review: Diamond with lens facet - teal/amber accent -->
+  <circle cx="40" cy="40" r="40" fill="#FBBF24"/>
+  <g transform="translate(40, 40)">
+    <!-- Diamond form - standardized 2.0 outer -->
+    <polygon points="0,-22 -18,0 0,22 18,0" fill="none" stroke="white" stroke-width="2"/>
+    <!-- 4 facets with strong contrast -->
+    <polygon points="0,-22 -18,0 0,0" fill="white" opacity="0.2"/>
+    <polygon points="0,-22 18,0 0,0" fill="white" opacity="0.45"/>
+    <polygon points="-18,0 0,22 0,0" fill="white" opacity="0.35"/>
+    <polygon points="18,0 0,22 0,0" fill="white" opacity="0.6"/>
+    <!-- Teal accent facet at top -->
+    <polygon points="0,-22 -8,-8 0,-2 8,-8" fill="#0D9488" opacity="0.5"/>
+    <!-- Central facet point marker - scaled up with stroke -->
+    <polygon points="-4,0 0,-4 4,0 0,4" fill="white" stroke="white" stroke-width="1.5" opacity="0.8"/>
+    <!-- Lens/eye element - standardized 1.5 -->
+    <ellipse cx="0" cy="0" rx="10" ry="5" fill="none" stroke="white" stroke-width="1.5" opacity="0.9"/>
+    <circle cx="0" cy="0" r="3" fill="white" opacity="0.5"/>
+  </g>
+</svg>

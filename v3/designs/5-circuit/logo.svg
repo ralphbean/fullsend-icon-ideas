@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
+  <defs>
+    <style>
+      .primary { fill: none; stroke: #F97316; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .secondary { fill: none; stroke: #F97316; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .decorative { fill: none; stroke: #F97316; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .pad { fill: #F97316; }
+    </style>
+  </defs>
+  <!-- Dark navy background -->
+  <rect width="300" height="100" rx="6" fill="#0F172A"/>
+
+  <!-- F letter from circuit traces -->
+  <path class="primary" d="M 20,22 L 20,78"/>
+  <path class="primary" d="M 20,22 L 52,22"/>
+  <path class="primary" d="M 20,48 L 45,48"/>
+  <!-- Pads on F -->
+  <circle class="pad" cx="20" cy="22" r="3.5"/>
+  <circle class="pad" cx="52" cy="22" r="3.5"/>
+  <circle class="pad" cx="20" cy="78" r="3"/>
+  <circle class="pad" cx="45" cy="48" r="3"/>
+  <circle class="pad" cx="20" cy="48" r="3.5"/>
+
+  <!-- Connecting trace between F and S -->
+  <path class="primary" d="M 52,22 L 57,22 L 57,15 L 62,15 L 62,22"/>
+  <circle class="pad" cx="57" cy="15" r="3"/>
+
+  <!-- S letter from circuit traces -->
+  <path class="primary" d="M 90,22 L 62,22"/>
+  <path class="primary" d="M 62,22 L 62,48"/>
+  <path class="primary" d="M 62,48 L 90,48"/>
+  <path class="primary" d="M 90,48 L 90,78"/>
+  <path class="primary" d="M 90,78 L 62,78"/>
+  <!-- Pads on S -->
+  <circle class="pad" cx="90" cy="22" r="3.5"/>
+  <circle class="pad" cx="62" cy="22" r="3.5"/>
+  <circle class="pad" cx="62" cy="48" r="3.5"/>
+  <circle class="pad" cx="90" cy="48" r="3.5"/>
+  <circle class="pad" cx="90" cy="78" r="3.5"/>
+  <circle class="pad" cx="62" cy="78" r="3"/>
+
+  <!-- Directional arrow-trace: launches UP and RIGHT from top-right of S -->
+  <path class="primary" d="M 90,22 L 90,14 L 104,14"/>
+  <path class="secondary" d="M 100,9 L 104,14 L 100,19"/>
+  <circle class="pad" cx="90" cy="14" r="3"/>
+  <circle class="pad" cx="104" cy="14" r="3.5"/>
+
+  <!-- Bridge trace from FS mark arrow into wordmark area -->
+  <path class="decorative" d="M 104,14 L 118,14 L 118,54"/>
+  <circle class="pad" cx="118" cy="54" r="3"/>
+
+  <!-- "fullsend" wordmark as stroke-based letterforms -->
+  <g fill="none" stroke="#F97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- f -->
+    <path d="M 122,42 L 122,68"/>
+    <path d="M 119,48 L 127,48"/>
+    <path d="M 124,42 Q 124,38 128,38"/>
+    <!-- u -->
+    <path d="M 132,48 L 132,62 Q 132,68 138,68 L 138,48"/>
+    <!-- l -->
+    <path d="M 142,40 L 142,68"/>
+    <!-- l -->
+    <path d="M 147,40 L 147,68"/>
+    <!-- s -->
+    <path d="M 157,50 Q 152,48 152,53 Q 152,58 157,58 Q 162,58 162,63 Q 162,68 157,68"/>
+    <!-- e -->
+    <path d="M 172,58 L 166,58 Q 166,48 172,50"/>
+    <path d="M 166,58 Q 166,68 172,66"/>
+    <!-- n -->
+    <path d="M 176,48 L 176,68"/>
+    <path d="M 176,52 Q 176,48 182,48 L 182,68"/>
+    <!-- d -->
+    <path d="M 192,40 L 192,68"/>
+    <path d="M 192,54 Q 186,48 186,58 Q 186,68 192,64"/>
+  </g>
+
+  <!-- Underline trace at full opacity -->
+  <path class="decorative" d="M 122,72 L 155,72 L 192,72"/>
+  <circle class="pad" cx="122" cy="72" r="3"/>
+  <circle class="pad" cx="155" cy="72" r="3"/>
+  <circle class="pad" cx="192" cy="72" r="3"/>
+</svg>

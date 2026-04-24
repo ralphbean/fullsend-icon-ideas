@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Production Feedback: Monitoring/oscillator circuit pattern -->
+  <defs>
+    <style>
+      .primary { fill: none; stroke: white; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .secondary { fill: none; stroke: white; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .decorative { fill: none; stroke: white; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <circle cx="40" cy="40" r="40" fill="#06B6D4"/>
+  <g>
+    <!-- Input trace -->
+    <path class="primary" d="M 10,40 L 18,40"/>
+    <!-- Oscillator waveform (square wave) -->
+    <path class="primary" d="M 18,40 L 18,26 L 28,26 L 28,54 L 38,54 L 38,26 L 48,26 L 48,54 L 58,54 L 58,40"/>
+    <!-- Output trace -->
+    <path class="primary" d="M 58,40 L 68,40"/>
+    <!-- Monitor line underneath - full opacity -->
+    <path class="decorative" d="M 22,64 L 56,64"/>
+    <!-- Tick marks on monitor line - full opacity -->
+    <path class="decorative" d="M 28,61 L 28,67"/>
+    <path class="decorative" d="M 38,61 L 38,67"/>
+    <path class="decorative" d="M 48,61 L 48,67"/>
+  </g>
+  <!-- Pads -->
+  <g fill="white">
+    <circle cx="10" cy="40" r="3"/>
+    <circle cx="68" cy="40" r="3.5"/>
+    <circle cx="18" cy="26" r="3.5"/>
+    <circle cx="28" cy="26" r="3.5"/>
+    <circle cx="38" cy="26" r="3"/>
+    <circle cx="48" cy="26" r="3"/>
+    <circle cx="58" cy="54" r="3.5"/>
+    <circle cx="48" cy="54" r="3"/>
+    <circle cx="38" cy="54" r="3.5"/>
+    <circle cx="28" cy="54" r="3"/>
+  </g>
+</svg>

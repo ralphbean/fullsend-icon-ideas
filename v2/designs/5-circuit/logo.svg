@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
+  <defs>
+    <style>
+      .trace { fill: none; stroke: #F97316; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .pad { fill: #F97316; }
+      .trace-text { fill: none; stroke: #F97316; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <!-- Dark navy background -->
+  <rect width="300" height="100" rx="6" fill="#0F172A"/>
+
+  <!-- F letter from circuit traces -->
+  <path class="trace" d="M 20,22 L 20,78"/>
+  <path class="trace" d="M 20,22 L 52,22"/>
+  <path class="trace" d="M 20,48 L 45,48"/>
+  <!-- Pads on F: r=3 junction, r=2 terminal -->
+  <circle class="pad" cx="20" cy="22" r="3"/>
+  <circle class="pad" cx="52" cy="22" r="3"/>
+  <circle class="pad" cx="20" cy="78" r="2"/>
+  <circle class="pad" cx="45" cy="48" r="2"/>
+  <circle class="pad" cx="20" cy="48" r="3"/>
+
+  <!-- Connecting trace between F and S - FULL OPACITY, prominent -->
+  <path class="trace" d="M 52,22 L 57,22 L 57,15 L 62,15 L 62,22"/>
+  <circle class="pad" cx="57" cy="15" r="2"/>
+
+  <!-- S letter from circuit traces -->
+  <path class="trace" d="M 90,22 L 62,22"/>
+  <path class="trace" d="M 62,22 L 62,48"/>
+  <path class="trace" d="M 62,48 L 90,48"/>
+  <path class="trace" d="M 90,48 L 90,78"/>
+  <path class="trace" d="M 90,78 L 62,78"/>
+  <!-- Pads on S -->
+  <circle class="pad" cx="90" cy="22" r="3"/>
+  <circle class="pad" cx="62" cy="22" r="3"/>
+  <circle class="pad" cx="62" cy="48" r="3"/>
+  <circle class="pad" cx="90" cy="48" r="3"/>
+  <circle class="pad" cx="90" cy="78" r="3"/>
+  <circle class="pad" cx="62" cy="78" r="2"/>
+
+  <!-- Directional arrow-trace exiting the S: "full send" momentum -->
+  <path class="trace" d="M 90,78 L 98,78 L 98,60 L 108,60" stroke-width="3"/>
+  <path class="trace" d="M 103,55 L 108,60 L 103,65" stroke-width="2.5"/>
+  <circle class="pad" cx="98" cy="78" r="2"/>
+  <circle class="pad" cx="108" cy="60" r="3"/>
+
+  <!-- Bridge trace from FS mark into wordmark area -->
+  <path class="trace-text" d="M 108,60 L 118,60 L 118,54"/>
+  <circle class="pad" cx="118" cy="54" r="2"/>
+
+  <!-- "fullsend" wordmark as paths (not system font) -->
+  <g fill="#F97316" stroke="none">
+    <!-- f -->
+    <path d="M 122,42 L 122,68 M 119,48 L 127,48 M 124,42 Q 124,38 128,38"/>
+    <!-- u -->
+    <path d="M 132,48 L 132,62 Q 132,68 138,68 L 138,48"/>
+    <!-- l -->
+    <path d="M 142,40 L 142,68"/>
+    <!-- l -->
+    <path d="M 147,40 L 147,68"/>
+    <!-- s -->
+    <path d="M 157,50 Q 152,48 152,53 Q 152,58 157,58 Q 162,58 162,63 Q 162,68 157,68"/>
+    <!-- e -->
+    <path d="M 172,58 L 166,58 Q 166,48 172,50 M 166,58 Q 166,68 172,66"/>
+    <!-- n -->
+    <path d="M 176,48 L 176,68 M 176,52 Q 176,48 182,48 L 182,68"/>
+    <!-- d -->
+    <path d="M 192,40 L 192,68 M 192,54 Q 186,48 186,58 Q 186,68 192,64"/>
+  </g>
+  <!-- Circuit-trace treatment on wordmark: underline trace -->
+  <path class="trace-text" d="M 122,72 L 155,72 L 160,72 L 192,72" opacity="0.6"/>
+  <circle class="pad" cx="122" cy="72" r="2"/>
+  <circle class="pad" cx="155" cy="72" r="2"/>
+  <circle class="pad" cx="192" cy="72" r="2"/>
+
+  <!-- Small decorative trace extending right from wordmark -->
+  <path class="trace-text" d="M 192,72 L 210,72 L 210,64" opacity="0.4"/>
+  <circle class="pad" cx="210" cy="64" r="2" opacity="0.4"/>
+</svg>

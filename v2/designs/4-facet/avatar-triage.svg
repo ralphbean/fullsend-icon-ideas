@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Triage: Prism splitting light - engineered angular crystal -->
+  <circle cx="40" cy="40" r="40" fill="#0D9488"/>
+  <g transform="translate(40, 40)">
+    <!-- Shared structural element: central facet point at origin -->
+    <!-- Prism body - angular, engineered -->
+    <polygon points="-10,18 0,-18 10,18" fill="white" opacity="0.35" stroke="white" stroke-width="2"/>
+    <!-- Left facet - darker -->
+    <polygon points="-10,18 0,-18 0,18" fill="white" opacity="0.15"/>
+    <!-- Right facet - lighter -->
+    <polygon points="0,-18 10,18 0,18" fill="white" opacity="0.5"/>
+    <!-- Central facet point marker -->
+    <polygon points="-3,4 0,-2 3,4 0,6" fill="white" opacity="0.6"/>
+    <!-- Incoming beam -->
+    <line x1="-24" y1="-2" x2="-6" y2="4" stroke="white" stroke-width="2" opacity="0.8"/>
+    <!-- Split beams - sharp angular output -->
+    <line x1="6" y1="-4" x2="24" y2="-16" stroke="white" stroke-width="2" opacity="0.9"/>
+    <line x1="7" y1="2" x2="25" y2="0" stroke="white" stroke-width="2" opacity="0.65"/>
+    <line x1="8" y1="8" x2="24" y2="16" stroke="white" stroke-width="2" opacity="0.4"/>
+  </g>
+</svg>

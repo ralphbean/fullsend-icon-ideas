@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <linearGradient id="signal-triage-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <!-- Circle background - shifted from #10B981 to differentiate from upstreaming -->
+  <circle cx="40" cy="40" r="40" fill="url(#signal-triage-bg)"/>
+  <!-- Incoming waveform (derived from icon shape, 3 peaks) -->
+  <path d="M 10,40 C 13,40 15,37 17,34 C 19,31 21,43 23,40 C 25,37 27,32 30,40" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <!-- Split point -->
+  <circle cx="32" cy="40" r="3" fill="white"/>
+  <!-- Upper channel -->
+  <path d="M 32,40 C 38,32 46,20 56,18" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Middle channel -->
+  <path d="M 32,40 C 44,40 54,40 68,40" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Lower channel -->
+  <path d="M 32,40 C 38,48 46,60 56,62" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- End dots -->
+  <circle cx="56" cy="18" r="3" fill="white" opacity="0.8"/>
+  <circle cx="68" cy="40" r="3" fill="white" opacity="0.8"/>
+  <circle cx="56" cy="62" r="3" fill="white" opacity="0.8"/>
+</svg>

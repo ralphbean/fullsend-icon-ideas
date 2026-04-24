@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Technology Research: Simplified telescope as dispatch arrow (3 elements, no rotation transforms) -->
+  <circle cx="40" cy="40" r="38" fill="#EC4899"/>
+  <g transform="translate(40, 40)" fill="white" stroke="none">
+    <!-- Telescope body as a bold angled arrow shape -->
+    <polygon points="-12,10 16,-14 20,-10 -6,12"/>
+    <!-- Lens circle at far end -->
+    <circle cx="18" cy="-14" r="6" fill="none" stroke="white" stroke-width="3"/>
+    <!-- Discovery sparkle -->
+    <rect x="16" y="-26" width="3" height="8" rx="1.5"/>
+    <rect x="13" y="-21" width="9" height="3" rx="1.5"/>
+  </g>
+</svg>

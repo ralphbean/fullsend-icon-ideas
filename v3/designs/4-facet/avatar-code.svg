@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Code: Faceted hexagon with bracket/angle elements -->
+  <circle cx="40" cy="40" r="40" fill="#F87171"/>
+  <g transform="translate(40, 40)">
+    <!-- Hexagonal outer form -->
+    <polygon points="0,-20 -17,-10 -17,10 0,20 17,10 17,-10" fill="none" stroke="white" stroke-width="2"/>
+    <!-- 6 facets with high contrast -->
+    <polygon points="0,-20 -17,-10 0,0" fill="white" opacity="0.45"/>
+    <polygon points="0,-20 17,-10 0,0" fill="white" opacity="0.3"/>
+    <polygon points="-17,-10 -17,10 0,0" fill="white" opacity="0.15"/>
+    <polygon points="17,-10 17,10 0,0" fill="white" opacity="0.6"/>
+    <polygon points="-17,10 0,20 0,0" fill="white" opacity="0.3"/>
+    <polygon points="17,10 0,20 0,0" fill="white" opacity="0.45"/>
+    <!-- Teal accent facet -->
+    <polygon points="0,-20 -8,-15 0,-10 8,-15" fill="#0D9488" opacity="0.6"/>
+    <!-- Code bracket elements - angular < > within crystal -->
+    <polyline points="-6,-8 -11,0 -6,8" fill="none" stroke="white" stroke-width="2" stroke-linejoin="miter" opacity="0.9"/>
+    <polyline points="6,-8 11,0 6,8" fill="none" stroke="white" stroke-width="2" stroke-linejoin="miter" opacity="0.9"/>
+    <!-- Central facet point marker - scaled up with stroke -->
+    <polygon points="-4,0 0,-4 4,0 0,4" fill="white" stroke="white" stroke-width="1.5" opacity="0.8"/>
+    <!-- Structural center line - standardized 1.5 -->
+    <line x1="0" y1="-20" x2="0" y2="20" stroke="white" stroke-width="1.5" opacity="0.5"/>
+  </g>
+</svg>

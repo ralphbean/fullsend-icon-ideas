@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="iconBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#12121f"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect x="0" y="0" width="100" height="100" rx="18" fill="url(#iconBg)"/>
+  <!-- Signature waveform: 6 peaks, increasing amplitude left to right = "full send" -->
+  <path d="M 10,50 C 14,50 16,48 18,46 C 20,44 22,54 24,50 C 26,46 28,42 30,38 C 32,34 34,58 36,50 C 38,42 40,36 43,30 C 46,24 49,62 52,50 C 55,38 57,28 60,20 C 63,12 66,68 70,50 C 74,32 76,50 80,50 L 88,50" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Burst lines radiating from the final peak (transmission energy) -->
+  <line x1="78" y1="38" x2="86" y2="30" stroke="#10B981" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <line x1="80" y1="44" x2="90" y2="40" stroke="#10B981" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <line x1="78" y1="56" x2="86" y2="62" stroke="#10B981" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+</svg>

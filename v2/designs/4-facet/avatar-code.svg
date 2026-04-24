@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Code: Hexagonal engineered crystal -->
+  <circle cx="40" cy="40" r="40" fill="#F87171"/>
+  <g transform="translate(40, 40)">
+    <!-- Shared structural element: central facet point at origin -->
+    <!-- Hexagonal outer form - 50% of circle diameter -->
+    <polygon points="0,-20 -17,-10 -17,10 0,20 17,10 17,-10" fill="none" stroke="white" stroke-width="2"/>
+    <!-- 6 facets with high contrast, deliberate light gradient -->
+    <polygon points="0,-20 -17,-10 0,0" fill="white" opacity="0.45"/>
+    <polygon points="0,-20 17,-10 0,0" fill="white" opacity="0.3"/>
+    <polygon points="-17,-10 -17,10 0,0" fill="white" opacity="0.15"/>
+    <polygon points="17,-10 17,10 0,0" fill="white" opacity="0.6"/>
+    <polygon points="-17,10 0,20 0,0" fill="white" opacity="0.3"/>
+    <polygon points="17,10 0,20 0,0" fill="white" opacity="0.45"/>
+    <!-- Central facet point marker -->
+    <polygon points="-3,0 0,-3 3,0 0,3" fill="white" opacity="0.7"/>
+    <!-- Structural center line -->
+    <line x1="0" y1="-20" x2="0" y2="20" stroke="white" stroke-width="1.5" opacity="0.6"/>
+  </g>
+</svg>

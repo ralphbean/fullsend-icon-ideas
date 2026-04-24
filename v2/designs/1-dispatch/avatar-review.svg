@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Review: Magnifying glass with check, plus dispatch arrow -->
+  <circle cx="40" cy="40" r="38" fill="#EAB308"/>
+  <g transform="translate(40, 40)" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Magnifying glass -->
+    <circle cx="-4" cy="-4" r="12"/>
+    <!-- Checkmark inside -->
+    <polyline points="-10,-4 -6,2 2,-8" stroke-width="3"/>
+    <!-- Dispatch arrow as the handle -->
+    <line x1="5" y1="5" x2="18" y2="18" stroke-width="3"/>
+    <polygon points="18,18 22,12 12,14" fill="white" stroke="none"/>
+  </g>
+</svg>

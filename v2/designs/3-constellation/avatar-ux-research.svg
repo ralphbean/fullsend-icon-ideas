@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <circle cx="40" cy="40" r="40" fill="#8B5CF6"/>
+  <!-- UX Research: person-like constellation, sparse (3 key nodes + limbs), large head -->
+  <!-- Skeleton lines - bold -->
+  <g stroke="white" stroke-width="3" stroke-opacity="0.9">
+    <!-- Head to shoulders -->
+    <line x1="40" y1="10" x2="40" y2="26"/>
+    <!-- Shoulders -->
+    <line x1="40" y1="26" x2="24" y2="30"/>
+    <line x1="40" y1="26" x2="56" y2="30"/>
+  </g>
+  <g stroke="white" stroke-width="2" stroke-opacity="0.75">
+    <!-- Arms reaching out -->
+    <line x1="24" y1="30" x2="14" y2="40"/>
+    <line x1="56" y1="30" x2="66" y2="40"/>
+    <!-- Torso -->
+    <line x1="40" y1="26" x2="40" y2="50"/>
+  </g>
+  <g stroke="white" stroke-width="1.5" stroke-opacity="0.6">
+    <!-- Legs -->
+    <line x1="40" y1="50" x2="28" y2="68"/>
+    <line x1="40" y1="50" x2="52" y2="68"/>
+  </g>
+  <g fill="white">
+    <!-- Head - very large -->
+    <circle cx="40" cy="10" r="6"/>
+    <!-- Shoulders -->
+    <circle cx="40" cy="26" r="3"/>
+    <circle cx="24" cy="30" r="3.5"/>
+    <circle cx="56" cy="30" r="3.5"/>
+    <!-- Hands - medium -->
+    <circle cx="14" cy="40" r="3"/>
+    <circle cx="66" cy="40" r="3"/>
+    <!-- Hips -->
+    <circle cx="40" cy="50" r="3"/>
+    <!-- Feet - small -->
+    <circle cx="28" cy="68" r="2"/>
+    <circle cx="52" cy="68" r="2"/>
+  </g>
+</svg>

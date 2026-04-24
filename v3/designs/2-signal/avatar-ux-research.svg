@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <linearGradient id="signal-ux-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#DB2777"/>
+    </linearGradient>
+  </defs>
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="url(#signal-ux-bg)"/>
+  <!-- Upper arc of eye with waveform oscillation texture -->
+  <path d="M 12,40 C 16,30 20,26 24,22 C 26,24 28,20 30,18 C 32,20 34,17 36,16 C 38,17 40,16 40,16 C 40,16 42,17 44,16 C 46,17 48,20 50,18 C 52,20 54,24 56,22 C 60,26 64,30 68,40" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Lower arc of eye with waveform oscillation texture -->
+  <path d="M 12,40 C 16,50 20,54 24,58 C 26,56 28,60 30,62 C 32,60 34,63 36,64 C 38,63 40,64 40,64 C 40,64 42,63 44,64 C 46,63 48,60 50,62 C 52,60 54,56 56,58 C 60,54 64,50 68,40" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Iris ring -->
+  <circle cx="40" cy="40" r="8" fill="none" stroke="white" stroke-width="2.5"/>
+  <!-- Pupil -->
+  <circle cx="40" cy="40" r="3" fill="white"/>
+</svg>

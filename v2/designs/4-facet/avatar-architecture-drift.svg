@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Architecture Drift: Fractured columnar crystal - engineered -->
+  <circle cx="40" cy="40" r="40" fill="#6366F1"/>
+  <g transform="translate(40, 40)">
+    <!-- Shared structural element: central facet point at origin -->
+    <!-- Columnar crystal - 50-60% of diameter -->
+    <polygon points="0,-24 -12,-20 -14,0 -12,22 0,24 12,22 14,0 12,-20" fill="none" stroke="white" stroke-width="2"/>
+    <!-- Left face -->
+    <polygon points="0,-24 -12,-20 -14,0 -12,22 0,24 0,0" fill="white" opacity="0.2"/>
+    <!-- Right face -->
+    <polygon points="0,-24 12,-20 14,0 12,22 0,24 0,0" fill="white" opacity="0.4"/>
+    <!-- Top cap -->
+    <polygon points="0,-24 -12,-20 0,-16 12,-20" fill="white" opacity="0.55"/>
+    <!-- Central facet point marker -->
+    <polygon points="-3,0 0,-3 3,0 0,3" fill="white" opacity="0.7"/>
+    <!-- Fracture line - bold, visible -->
+    <polyline points="-14,0 -8,-4 -2,2 4,-4 8,2 14,0" fill="none" stroke="white" stroke-width="2.5" opacity="0.9" stroke-linecap="round"/>
+    <!-- Crack branches -->
+    <line x1="-2" y1="2" x2="-4" y2="8" stroke="white" stroke-width="1.5" opacity="0.7"/>
+    <line x1="4" y1="-4" x2="6" y2="-10" stroke="white" stroke-width="1.5" opacity="0.7"/>
+  </g>
+</svg>

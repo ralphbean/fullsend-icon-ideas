@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Rounded square background - dark navy -->
+  <rect x="4" y="4" width="92" height="92" rx="18" ry="18" fill="#1A2744"/>
+  <!-- Single bold aggressive forward chevron - white, high contrast -->
+  <g transform="translate(50, 50)">
+    <polygon points="-16,-28 20,0 -16,28 -6,0" fill="white"/>
+  </g>
+</svg>

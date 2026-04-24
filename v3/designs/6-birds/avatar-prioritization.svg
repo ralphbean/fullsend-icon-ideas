@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>Prioritization avatar - lead bird at V-formation point</title>
+  <circle cx="40" cy="40" r="40" fill="#F59E0B"/>
+  <!-- Lead bird - angular, commanding, bold crown -->
+  <g transform="translate(40, 36) rotate(-15)">
+    <!-- Body - angular wedge -->
+    <path d="M-5,8 L0,-6 L5,8 L0,6Z" fill="#FFFBEB"/>
+    <!-- Left wing - wide power stroke, sharp angle -->
+    <path d="M-4,-2 L-18,-18 L-28,-8 L-5,2Z" fill="white"/>
+    <!-- Right wing - matching power stroke -->
+    <path d="M4,-2 L18,-18 L28,-8 L5,2Z" fill="white"/>
+    <!-- Wing feather spars - bold -->
+    <path d="M-5,1 L-22,-10" stroke="#D97706" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <path d="M5,1 L22,-10" stroke="#D97706" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <!-- Head - angular -->
+    <path d="M-4,-8 L0,-12 L4,-8 L0,-5Z" fill="white"/>
+    <!-- Crown/crest - LARGE, 10 units, leader marker -->
+    <path d="M-4,-12 L-3,-20 L0,-14 L3,-20 L4,-12Z" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+    <!-- Beak - forward facing -->
+    <path d="M-1.5,-10 L0,-16 L1.5,-10Z" fill="#D97706"/>
+    <!-- Eyes -->
+    <circle cx="-2" cy="-10" r="1.3" fill="#D97706"/>
+    <circle cx="2" cy="-10" r="1.3" fill="#D97706"/>
+    <!-- Tail - angular spread -->
+    <path d="M-4,8 L-7,16 L0,12 L7,16 L4,8Z" fill="#FEF3C7"/>
+  </g>
+  <!-- Trailing birds - bold angular chevrons -->
+  <g opacity="0.7">
+    <path d="M12,52 L8,48 L4,52 L8,51Z" fill="white"/>
+    <path d="M12,51 L8,50 L16,50Z" fill="white"/>
+    <path d="M62,54 L58,50 L54,54 L58,53Z" fill="white"/>
+    <path d="M62,53 L58,52 L66,52Z" fill="white"/>
+  </g>
+</svg>

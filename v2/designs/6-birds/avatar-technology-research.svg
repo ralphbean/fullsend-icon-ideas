@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Circle background -->
+  <circle cx="40" cy="40" r="40" fill="#6366F1"/>
+  <!-- Albatross soaring at high speed - vast wingspan, distinctive wing-tip curls -->
+  <g transform="translate(40, 42)">
+    <!-- Body - horizontal, fast glide -->
+    <ellipse cx="0" cy="0" rx="8" ry="4" fill="#EEF2FF"/>
+    <!-- Left wing - fully outstretched, massive span -->
+    <path d="M-6,-2 Q-16,-16 -30,-12 Q-22,-6 -8,0Z" fill="white"/>
+    <!-- Right wing - fully outstretched -->
+    <path d="M6,-2 Q16,-16 30,-12 Q22,-6 8,0Z" fill="white"/>
+    <!-- Wing structure lines -->
+    <path d="M-8,0 Q-16,-10 -26,-10" stroke="#6366F1" stroke-width="0.7" fill="none" opacity="0.2"/>
+    <path d="M8,0 Q16,-10 26,-10" stroke="#6366F1" stroke-width="0.7" fill="none" opacity="0.2"/>
+    <!-- Wing tip curls - distinctive soaring marker -->
+    <path d="M-30,-12 Q-32,-14 -31,-18" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M30,-12 Q32,-14 31,-18" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- Secondary curl feathers -->
+    <path d="M-28,-11 Q-30,-12 -29,-15" stroke="#E0E7FF" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <path d="M28,-11 Q30,-12 29,-15" stroke="#E0E7FF" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <!-- Head -->
+    <circle cx="-9" cy="-2" r="4.5" fill="white"/>
+    <!-- Beak - long, explorer -->
+    <path d="M-13,-3 L-20,-2.5 L-13,-1Z" fill="#6366F1"/>
+    <!-- Eye -->
+    <circle cx="-10.5" cy="-3" r="1.1" fill="#6366F1"/>
+    <!-- Tail - spread for stability -->
+    <path d="M7,2 Q14,4 16,10 Q10,6 8,4Z" fill="#E0E7FF"/>
+    <path d="M7,2 Q14,0 18,4 Q12,4 8,3Z" fill="#EEF2FF"/>
+  </g>
+</svg>

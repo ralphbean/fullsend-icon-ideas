@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Prioritization: Stacked crystal layers - centered, reduced to 6 polygons -->
+  <circle cx="40" cy="40" r="40" fill="#34D399"/>
+  <g transform="translate(40, 36)">
+    <!-- Shifted up ~4px (translate 36 instead of 40) to center the stack -->
+    <!-- Top layer (smallest, highest contrast) - top face + front face = 2 polygons -->
+    <polygon points="0,-18 -10,-12 0,-6 10,-12" fill="white" opacity="0.55" stroke="white" stroke-width="2"/>
+    <polygon points="10,-12 10,-8 0,-2 0,-6" fill="white" opacity="0.4"/>
+
+    <!-- Middle layer - top face + front face = 2 polygons -->
+    <polygon points="0,-2 -16,6 0,14 16,6" fill="white" opacity="0.35" stroke="white" stroke-width="2"/>
+    <polygon points="16,6 16,10 0,18 0,14" fill="white" opacity="0.3"/>
+
+    <!-- Amber accent facet on top layer -->
+    <polygon points="0,-18 -5,-15 0,-12 5,-15" fill="#FBBF24" opacity="0.65"/>
+
+    <!-- Central facet point marker - scaled up with stroke -->
+    <polygon points="-4,4 0,0 4,4 0,8" fill="white" stroke="white" stroke-width="1.5" opacity="0.8"/>
+  </g>
+</svg>
